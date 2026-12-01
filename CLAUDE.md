@@ -30,12 +30,15 @@ Buffer publishes from raw GitHub links:
 - LinkedIn (Top Academy page) channel: `6b0e8a608541f09ecb06236e`
 - Instagram (@topacademycips, business) channel: `6b0e8e3a8541f09ecb06548c`
 - Instagram feed image: type `post`. Instagram video: type `reel`, shouldShareToFeed true. Story: type `story`, using the 9:16 version.
-- **Two posts per day, Mon–Sat (Anar's request): one educational and one fun.** Times (Baku):
-  | Post | LinkedIn page | Instagram (feed + story) |
+- **Three posts per day, Mon–Sat (Anar's request): one per course, CIPS · Procurement & Supply Fundamentals · English for Supply Chain.** Each post promotes its course with a call to action. Rotate which course takes which slot. The EVENING slot is the day's fun video (chat, cartoon or character series), the other two are educational (carousel, image or short video). Every course should get a fun video at least twice a week. Times (Baku):
+  | Slot | LinkedIn page | Instagram (feed/reel + story) |
   |---|---|---|
-  | Educational | 09:30 | 13:00 |
-  | Fun / humour video | 18:00 | 19:30 (reel + story) |
+  | Morning | 09:30 | 12:00 |
+  | Afternoon | 13:30 | 16:00 |
+  | Evening (fun) | 18:00 | 19:30 |
   Use mode `customScheduled` with a `+04:00` dueAt. Do NOT use the Buffer queue, because its default slots include night times Anar rejected. Never post at night.
+- **ONE APPROVAL PER DAY.** Each morning send all 3 posts in ONE message. When Anar replies "approved", schedule ALL of that day's posts (LinkedIn, Instagram feed/reel and stories) at once and do not ask again for any of them. If he approves only some, or asks for changes, schedule the approved ones, revise the rest, and ask only about those.
+- Buffer free plan: at most 10 scheduled posts per channel at a time. One day is 3 LinkedIn and up to 6 Instagram (3 feed + 3 stories), so schedule one day at a time.
 - If approval arrives after a slot has passed: publish that channel now if it's between 08:00 and 21:00 Baku time; otherwise schedule it for the same time the next day.
 - **NEVER publish or schedule anything without Anar's explicit approval** of that day's post.
 
@@ -54,7 +57,7 @@ Buffer publishes from raw GitHub links:
    - Plus any live news: tariffs, freight rates, port congestion, strikes, commodity prices, AI in procurement, ESG rules, Azerbaijan public procurement updates, and CIPS events or exam dates.
    Seasonal humour ideas: "Dekabrda satınalmaçı" (everyone wants everything before 31 December), "Təchizatçı: 'Bayramdan sonra' 🎄", the year-end stock count chaos, "the boss found unused budget on 28 December", "New Year's resolutions of a buyer".
 1. Read `posts/LOG.md` to avoid repeating topics. Rotate: CIPS · Fundamentals · English for Supply Chain · practical procurement tip · Azerbaijani humour.
-   **Engagement priority (Anar's explicit request):** funny, relatable short videos get the most attention. The "Satınalmaçının bir günü" chat video and the "Yük yoldadır" cartoon are the gold standard. **Every day: 1 educational post + 1 fun video** (see the times table). Every humour video should still teach one small lesson and end with the course call to action. Ideas to vary the format:
+   **Engagement priority (Anar's explicit request):** funny, relatable short videos get the most attention. The "Satınalmaçının bir günü" chat video and the "Yük yoldadır" cartoon are the gold standard. **Every day: 3 posts, one per course, with the evening one a fun video** (see the times table). Every humour video should still teach one small lesson and end with the course call to action. Ideas to vary the format:
    - chat with the boss, a supplier, finance, or the warehouse ("Təchizatçı: 'Yük yoldadır' 🚚 … 3 həftə sonra")
    - "Expectation vs reality" in procurement
    - "Types of suppliers" or "Types of buyers" character series
@@ -65,7 +68,7 @@ Buffer publishes from raw GitHub links:
    Keep them 20–35 s, vertical 9:16, with big text, emoji, pop-in animations and the shake effect on the punchline. Mainly Azerbaijani with small English subtitles, or English-first for English-course jokes. Never mock real companies or people.
 2. Make the media: a feed version plus a 9:16 story version (for videos, the same 9:16 video can serve as reel and story).
 3. Commit to `posts/YYYY-MM-DD/` and push to main.
-4. Send Anar both posts of the day (media plus full captions) in one message, with the exact plan (channels and times). Ask for "approved", or let him approve or change each post separately. Before making a post, check Buffer (list_posts) for anything already scheduled that day so you never double-book a slot.
+4. Send Anar all 3 posts of the day (media plus full captions, labelled by course and slot) in one message, with the exact plan (channels and times). Ask for "approved", or let him approve or change each post separately. Before making a post, check Buffer (list_posts) for anything already scheduled that day so you never double-book a slot.
 5. After approval, create the Buffer posts, then confirm with the links.
 6. Append a line to `posts/LOG.md`.
 
