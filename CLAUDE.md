@@ -49,6 +49,7 @@ Buffer publishes from raw GitHub links:
    - "When the invoice doesn't match the PO" reaction-style videos
    - English for Supply Chain comedy (funny misunderstandings in emails or calls)
    - tie-ins with current news or trends (from step 0) when they fit
+   - **Animated cartoon characters** (`templates/video_9x16_cartoon.html`): SVG characters that blink, talk (mouth moves while their bubble shows), sweat, sip drinks; scenes such as the office, the beach and the warehouse. Reuse the recurring cast: the buyer (teal shirt), the supplier (orange Hawaiian shirt, sunglasses) and the boss.
    Keep them 20–35 s, vertical 9:16, with big text, emoji, pop-in animations and the shake effect on the punchline. Mainly Azerbaijani with small English subtitles, or English-first for English-course jokes. Never mock real companies or people.
 2. Make the media: a feed version plus a 9:16 story version (for videos, the same 9:16 video can serve as reel and story).
 3. Commit to `posts/YYYY-MM-DD/` and push to main.
@@ -57,5 +58,6 @@ Buffer publishes from raw GitHub links:
 6. Append a line to `posts/LOG.md`.
 
 ## Queue of ready-made content
+- Next free humour slot: `drafts/yuk-yoldadir.mp4` (9:16 cartoon, "Yük yoldadır!", the supplier on the beach while the truck hasn't left). It still needs Anar's approval before posting. Move it to posts/YYYY-MM-DD/ when used.
 - 2026-12-02: `posts/2026-12-02/english-5-mistakes.mp4` (4:5 video, "5 English mistakes buyers make", English for Supply Chain). Caption hook: "Be honest, how many of these have you written in a supplier email? 😅"
 - 2026-12-03: `posts/2026-12-03/cips-path-to-mcips.mp4` (4:5 video, "CIPS in 30 seconds", 5 levels to MCIPS).
