@@ -42,6 +42,14 @@ Buffer publishes from raw GitHub links:
    - current LinkedIn and Instagram content formats and trends (popular hooks, reel formats, carousel styles).
    Tie the post to something current where it fits naturally, for example: "This week freight rates on X rose… here's what buyers should do". Use only facts you verified in reputable sources. Keep numbers exact and source them in the caption when you quote figures (e.g. "Source: Reuters"). Avoid politics. When you send the draft to Anar, tell him in one line which trend or news item inspired it.
 1. Read `posts/LOG.md` to avoid repeating topics. Rotate: CIPS · Fundamentals · English for Supply Chain · practical procurement tip · Azerbaijani humour.
+   **Engagement priority (Anar's explicit request):** funny, relatable short videos get the most attention. The "Satınalmaçının bir günü" boss-vs-buyer chat video (`templates/video_9x16_comedy.html`) is the gold standard. Make **at least 3 humour videos per week** (Mon–Sat), alternating with educational posts. Every humour video should still teach one small lesson and end with the course call to action. Ideas to vary the format:
+   - chat with the boss, a supplier, finance, or the warehouse ("Təchizatçı: 'Yük yoldadır' 🚚 … 3 həftə sonra")
+   - "Expectation vs reality" in procurement
+   - "Types of suppliers" or "Types of buyers" character series
+   - "When the invoice doesn't match the PO" reaction-style videos
+   - English for Supply Chain comedy (funny misunderstandings in emails or calls)
+   - tie-ins with current news or trends (from step 0) when they fit
+   Keep them 20–35 s, vertical 9:16, with big text, emoji, pop-in animations and the shake effect on the punchline. Mainly Azerbaijani with small English subtitles, or English-first for English-course jokes. Never mock real companies or people.
 2. Make the media: a feed version plus a 9:16 story version (for videos, the same 9:16 video can serve as reel and story).
 3. Commit to `posts/YYYY-MM-DD/` and push to main.
 4. Send Anar the media files and the full caption, plus the exact plan (channels and times). Ask for "approved".
