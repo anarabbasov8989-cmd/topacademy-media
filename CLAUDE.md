@@ -66,3 +66,10 @@ Buffer publishes from raw GitHub links:
 - 2026-12-02 FUN: already scheduled in Buffer (cartoon "Yük yoldadır", LinkedIn 18:00, Instagram reel and story 19:30). Nothing more is needed for the fun slot that day.
 - 2026-12-02 EDUCATIONAL: `posts/2026-12-02/english-5-mistakes.mp4` (4:5 video, "5 English mistakes buyers make"). Caption hook: "Be honest, how many of these have you written in a supplier email? 😅" Needs Anar's approval.
 - 2026-12-03 EDUCATIONAL: `posts/2026-12-03/cips-path-to-mcips.mp4` (4:5 video, "CIPS in 30 seconds", 5 levels to MCIPS). Needs approval; make a new fun video for that day too.
+
+## Ready list: fun videos (9:16, with music, rendered)
+Use these for the daily FUN slot, one per day and oldest first, and still get Anar's approval in the daily message. When one is used, move the file to posts/YYYY-MM-DD/, log it, and delete its line here. Also keep making NEW fun videos (`templates/fun_lib.py` and `templates/fun_make_examples.py` contain reusable chat, cartoon and types-series builders), so this list never runs out.
+- `ready/fun-faktura-3way-match.mp4` (31 s): a Finance chat where PO says 100, invoice 120 and the warehouse received 80; lesson: the three-way match. Hook: "Faktura gəldi… Maliyyədən zəng gəlir 😬" Question: "Sizdə ən böyük fərq nə qədər olub? 👇"
+- `ready/fun-by-vs-until.mp4` (27 s): an English-course joke, "I will pay you until Friday" → the supplier wants to be paid every day; lesson: by vs until. English-first caption. Question: "Have you ever made this mistake? 😅"
+- `ready/fun-tender-expectation-reality.mp4` (28 s): cartoon, tender expectation (10 bids) vs reality (1 bid at 23:59, "Qiymət? Telefonda deyərəm 😎"); lesson: market research, a clear spec, enough time.
+- `ready/fun-types-of-buyers.mp4` (31 s): a character series of 4 types (Endirim ovçusu, Excel sehrbazı, Son dəqiqə qəhrəmanı, Strateji satınalmaçı). Question: "Siz hansısınız? 👇" Great for comments.
