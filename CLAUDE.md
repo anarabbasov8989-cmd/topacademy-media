@@ -30,7 +30,12 @@ Buffer publishes from raw GitHub links:
 - LinkedIn (Top Academy page) channel: `6b0e8a608541f09ecb06236e`
 - Instagram (@topacademycips, business) channel: `6b0e8e3a8541f09ecb06548c`
 - Instagram feed image: type `post`. Instagram video: type `reel`, shouldShareToFeed true. Story: type `story`, using the 9:16 version.
-- **Posting times (Baku), Mon–Sat:** LinkedIn **09:30**, Instagram feed **19:00**, Instagram story with the feed post. Use mode `customScheduled` with a `+04:00` dueAt. Do NOT use the Buffer queue, because its default slots include night times Anar rejected.
+- **Two posts per day, Mon–Sat (Anar's request): one educational and one fun.** Times (Baku):
+  | Post | LinkedIn page | Instagram (feed + story) |
+  |---|---|---|
+  | Educational | 09:30 | 13:00 |
+  | Fun / humour video | 18:00 | 19:30 (reel + story) |
+  Use mode `customScheduled` with a `+04:00` dueAt. Do NOT use the Buffer queue, because its default slots include night times Anar rejected. Never post at night.
 - If approval arrives after a slot has passed: publish that channel now if it's between 08:00 and 21:00 Baku time; otherwise schedule it for the same time the next day.
 - **NEVER publish or schedule anything without Anar's explicit approval** of that day's post.
 
@@ -42,7 +47,7 @@ Buffer publishes from raw GitHub links:
    - current LinkedIn and Instagram content formats and trends (popular hooks, reel formats, carousel styles).
    Tie the post to something current where it fits naturally, for example: "This week freight rates on X rose… here's what buyers should do". Use only facts you verified in reputable sources. Keep numbers exact and source them in the caption when you quote figures (e.g. "Source: Reuters"). Avoid politics. When you send the draft to Anar, tell him in one line which trend or news item inspired it.
 1. Read `posts/LOG.md` to avoid repeating topics. Rotate: CIPS · Fundamentals · English for Supply Chain · practical procurement tip · Azerbaijani humour.
-   **Engagement priority (Anar's explicit request):** funny, relatable short videos get the most attention. The "Satınalmaçının bir günü" boss-vs-buyer chat video (`templates/video_9x16_comedy.html`) is the gold standard. Make **at least 3 humour videos per week** (Mon–Sat), alternating with educational posts. Every humour video should still teach one small lesson and end with the course call to action. Ideas to vary the format:
+   **Engagement priority (Anar's explicit request):** funny, relatable short videos get the most attention. The "Satınalmaçının bir günü" chat video and the "Yük yoldadır" cartoon are the gold standard. **Every day: 1 educational post + 1 fun video** (see the times table). Every humour video should still teach one small lesson and end with the course call to action. Ideas to vary the format:
    - chat with the boss, a supplier, finance, or the warehouse ("Təchizatçı: 'Yük yoldadır' 🚚 … 3 həftə sonra")
    - "Expectation vs reality" in procurement
    - "Types of suppliers" or "Types of buyers" character series
@@ -53,11 +58,11 @@ Buffer publishes from raw GitHub links:
    Keep them 20–35 s, vertical 9:16, with big text, emoji, pop-in animations and the shake effect on the punchline. Mainly Azerbaijani with small English subtitles, or English-first for English-course jokes. Never mock real companies or people.
 2. Make the media: a feed version plus a 9:16 story version (for videos, the same 9:16 video can serve as reel and story).
 3. Commit to `posts/YYYY-MM-DD/` and push to main.
-4. Send Anar the media files and the full caption, plus the exact plan (channels and times). Ask for "approved".
+4. Send Anar both posts of the day (media plus full captions) in one message, with the exact plan (channels and times). Ask for "approved", or let him approve or change each post separately. Before making a post, check Buffer (list_posts) for anything already scheduled that day so you never double-book a slot.
 5. After approval, create the Buffer posts, then confirm with the links.
 6. Append a line to `posts/LOG.md`.
 
 ## Queue of ready-made content
-- Next free humour slot: `drafts/yuk-yoldadir.mp4` (9:16 cartoon, "Yük yoldadır!", the supplier on the beach while the truck hasn't left). It still needs Anar's approval before posting. Move it to posts/YYYY-MM-DD/ when used.
-- 2026-12-02: `posts/2026-12-02/english-5-mistakes.mp4` (4:5 video, "5 English mistakes buyers make", English for Supply Chain). Caption hook: "Be honest, how many of these have you written in a supplier email? 😅"
-- 2026-12-03: `posts/2026-12-03/cips-path-to-mcips.mp4` (4:5 video, "CIPS in 30 seconds", 5 levels to MCIPS).
+- 2026-12-02 FUN: already scheduled in Buffer (cartoon "Yük yoldadır", LinkedIn 18:00, Instagram reel and story 19:30). Nothing more is needed for the fun slot that day.
+- 2026-12-02 EDUCATIONAL: `posts/2026-12-02/english-5-mistakes.mp4` (4:5 video, "5 English mistakes buyers make"). Caption hook: "Be honest, how many of these have you written in a supplier email? 😅" Needs Anar's approval.
+- 2026-12-03 EDUCATIONAL: `posts/2026-12-03/cips-path-to-mcips.mp4` (4:5 video, "CIPS in 30 seconds", 5 levels to MCIPS). Needs approval; make a new fun video for that day too.
