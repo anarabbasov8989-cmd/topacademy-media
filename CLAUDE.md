@@ -72,4 +72,11 @@ Use these for the daily FUN slot, one per day and oldest first, and still get An
 - `ready/fun-faktura-3way-match.mp4` (31 s): a Finance chat where PO says 100, invoice 120 and the warehouse received 80; lesson: the three-way match. Hook: "Faktura gəldi… Maliyyədən zəng gəlir 😬" Question: "Sizdə ən böyük fərq nə qədər olub? 👇"
 - `ready/fun-by-vs-until.mp4` (27 s): an English-course joke, "I will pay you until Friday" → the supplier wants to be paid every day; lesson: by vs until. English-first caption. Question: "Have you ever made this mistake? 😅"
 - `ready/fun-tender-expectation-reality.mp4` (28 s): cartoon, tender expectation (10 bids) vs reality (1 bid at 23:59, "Qiymət? Telefonda deyərəm 😎"); lesson: market research, a clear spec, enough time.
+- `ready/fun-types-of-suppliers.mp4` (32 s): a follow-up series of 4 supplier types (“Yoldadır” ustası, Gizli qiymətçi, Kabus təchizatçı, Etibarlı tərəfdaş); lesson: evaluation criteria, KPIs, a strong contract. Post it after types-of-buyers. Question: "Sizinki hansıdır? 👇"
 - `ready/fun-types-of-buyers.mp4` (31 s): a character series of 4 types (Endirim ovçusu, Excel sehrbazı, Son dəqiqə qəhrəmanı, Strateji satınalmaçı). Question: "Siz hansısınız? 👇" Great for comments.
+
+## Ready list: educational carousels (4:5, 5 slides each)
+Each folder has slide PNGs (1–5) plus a PDF. LinkedIn: post the PDF as a `document` asset (title = carousel title, thumbnailUrl = slide 1 raw URL). Instagram: post as a multi-image `post` with slides 1–5, plus a 9:16 story of slide 1 (make it with the story-frame method: slide centred on navy, header and contact lines). Use one per EDUCATIONAL slot when no timelier topic is better; still get approval.
+- `ready/edu-cips-l2/`: "CIPS Level 2 explained in 5 slides" (who it's for, the 5 modules L2M1–L2M5 verified from cips.org, what you get, the L2M1 December call to action)
+- `ready/edu-incoterms/`: "EXW vs FOB vs DDP": Incoterms® 2020 made simple, with a pro tip ("FOB Poti Incoterms® 2020") and the note that ICC has started work towards Incoterms 2030 (verified Dec 2026 via DHL/ICC)
+- `ready/edu-english-10/`: "10 English phrases every buyer needs" plus 3 mistakes to avoid, with the English for Supply Chain call to action
