@@ -35,6 +35,12 @@ Buffer publishes from raw GitHub links:
 - **NEVER publish or schedule anything without Anar's explicit approval** of that day's post.
 
 ## Daily workflow
+0. **Research first (every day, before choosing the topic).** Use web search to check:
+   - global procurement and supply chain news from the last few days (shipping and freight, tariffs and trade rules, supplier risk, AI in procurement, sustainability and ESG, commodity prices);
+   - the Azerbaijan, Caspian and Middle Corridor market (logistics, public procurement rules, local business news, events in Baku);
+   - CIPS news and events;
+   - current LinkedIn and Instagram content formats and trends (popular hooks, reel formats, carousel styles).
+   Tie the post to something current where it fits naturally, for example: "This week freight rates on X rose… here's what buyers should do". Use only facts you verified in reputable sources. Keep numbers exact and source them in the caption when you quote figures (e.g. "Source: Reuters"). Avoid politics. When you send the draft to Anar, tell him in one line which trend or news item inspired it.
 1. Read `posts/LOG.md` to avoid repeating topics. Rotate: CIPS · Fundamentals · English for Supply Chain · practical procurement tip · Azerbaijani humour.
 2. Make the media: a feed version plus a 9:16 story version (for videos, the same 9:16 video can serve as reel and story).
 3. Commit to `posts/YYYY-MM-DD/` and push to main.
