@@ -88,3 +88,8 @@ Each folder has slide PNGs (1–5) plus a PDF. LinkedIn: post the PDF as a `docu
 - `ready/edu-cips-l2/`: "CIPS Level 2 explained in 5 slides" (who it's for, the 5 modules L2M1–L2M5 verified from cips.org, what you get, the L2M1 December call to action)
 - `ready/edu-incoterms/`: "EXW vs FOB vs DDP": Incoterms® 2020 made simple, with a pro tip ("FOB Poti Incoterms® 2020") and the note that ICC has started work towards Incoterms 2030 (verified Dec 2026 via DHL/ICC)
 - `ready/edu-english-10/`: "10 English phrases every buyer needs" plus 3 mistakes to avoid, with the English for Supply Chain call to action
+
+## Content calendar (Sheet), keep it updated
+Anar's timetable is a Claude Sheet: https://claude.ai/artifact/348kRrZMB6ed4yothka9Ms (artifact id `10a248b2-c3a6-44bc-aa69-5dd37bda6f72`, sheet "Calendar").
+Columns: Date, Day, Slot (Educational/Fun), Status (Published / Scheduled / Needs approval / To be created), Topic, Format, LinkedIn, Instagram, Trend / seasonal angle, Media file, Notes.
+Use the Claude Docs connector (guide topic.sheets first). Each day: plan from it; when you change a day's topic, update its row; after Anar approves and you schedule, set Status to "Scheduled"; the next day, mark yesterday's as "Published". Always keep about 10 days ahead filled in, adding new rows at the bottom (Mon–Sat, 2 rows per day). Never delete rows Anar edited, and never overwrite his edits; if he changed a row, follow his version.
