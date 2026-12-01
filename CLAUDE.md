@@ -1,0 +1,47 @@
+# Top Academy daily social posts: instructions for Claude
+
+This repository hosts the public media (images and videos) for Anar Abbasov's daily posts.
+Buffer publishes from raw GitHub links:
+`https://raw.githubusercontent.com/anarabbasov8989-cmd/topacademy-media/main/<path>`
+
+## Who and what
+- **Author:** Anar Abbasov, CIPS Programme Manager and Lead Instructor at **Top Academy**, Baku.
+- **Top Academy** is a **CIPS Approved Study Centre**. It is NOT yet an exam centre, so never write "exam centre".
+- **Courses (all start December 2026; enrolment open):**
+  - CIPS Level 2 (only module L2M1 runs in December). Launch price 300 AZN per module (regular 500 AZN).
+  - Procurement & Supply Fundamentals: a beginner course based on Anar's book "Procurement and Supply in 20 Steps". 230 AZN (regular 250 AZN).
+  - English for Supply Chain: 180 AZN per month (regular 200 AZN). Groups of 5–10, online and in-centre, certificate on completion.
+- **Contact:** topacademy.az · WhatsApp +994 77 542 67 36
+- Never name Anar's previous employers. Mention industries only, or "real supply chain experience".
+- Prices go in captions only when relevant. Never put prices on WhatsApp status images.
+
+## Style rules
+- **Bilingual:** English first, then Azerbaijani (🇦🇿 section). Azerbaijani-first is fine for comedy or local posts aimed at Azerbaijani audiences.
+- **Branding on every visual:** "TA TOP ACADEMY" logo at top left, a topacademy.az badge at top right, and a footer reading "Anar Abbasov · Lead Instructor, Top Academy" plus topacademy.az.
+- **Colours:** navy background #0b1b33, cards #13294b, gold accent #f2b134, teal #2bc4a0, muted blue text #8fb3d1, red #e0565b. **Font:** Inter.
+- **Sizes:** feed posts 1080x1350 (4:5); stories, reels and status 1080x1920 (9:16).
+- **Every video uses `assets/music.mp3`**, Anar's approved track. Fade it out over the last 2.5 s at volume 0.85.
+- Tone: friendly, practical, not too official. A hook in line 1, a question to drive comments, and a soft call to action.
+- Templates are in `templates/`. Render with Playwright and Chrome (`/usr/bin/google-chrome`). Videos are filmed frame by frame using `film.py`, joined with ffmpeg concat, then the music is added.
+- Check frames visually before rendering: no text overlapping the footer.
+
+## Buffer
+- Organization ID: `6b0e898ef9bd726dff36c0a1`
+- LinkedIn (Top Academy page) channel: `6b0e8a608541f09ecb06236e`
+- Instagram (@topacademycips, business) channel: `6b0e8e3a8541f09ecb06548c`
+- Instagram feed image: type `post`. Instagram video: type `reel`, shouldShareToFeed true. Story: type `story`, using the 9:16 version.
+- **Posting times (Baku), Mon–Sat:** LinkedIn **09:30**, Instagram feed **19:00**, Instagram story with the feed post. Use mode `customScheduled` with a `+04:00` dueAt. Do NOT use the Buffer queue, because its default slots include night times Anar rejected.
+- If approval arrives after a slot has passed: publish that channel now if it's between 08:00 and 21:00 Baku time; otherwise schedule it for the same time the next day.
+- **NEVER publish or schedule anything without Anar's explicit approval** of that day's post.
+
+## Daily workflow
+1. Read `posts/LOG.md` to avoid repeating topics. Rotate: CIPS · Fundamentals · English for Supply Chain · practical procurement tip · Azerbaijani humour.
+2. Make the media: a feed version plus a 9:16 story version (for videos, the same 9:16 video can serve as reel and story).
+3. Commit to `posts/YYYY-MM-DD/` and push to main.
+4. Send Anar the media files and the full caption, plus the exact plan (channels and times). Ask for "approved".
+5. After approval, create the Buffer posts, then confirm with the links.
+6. Append a line to `posts/LOG.md`.
+
+## Queue of ready-made content
+- 2026-12-02: `posts/2026-12-02/english-5-mistakes.mp4` (4:5 video, "5 English mistakes buyers make", English for Supply Chain). Caption hook: "Be honest, how many of these have you written in a supplier email? 😅"
+- 2026-12-03: `posts/2026-12-03/cips-path-to-mcips.mp4` (4:5 video, "CIPS in 30 seconds", 5 levels to MCIPS).

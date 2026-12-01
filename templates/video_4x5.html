@@ -1,0 +1,87 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0b1b33;width:1080px;height:1350px;overflow:hidden}
+.s{width:1080px;height:1350px;position:absolute;inset:0;background:#0b1b33;color:#fff;padding:190px 96px 110px;display:none;flex-direction:column}
+.s.on{display:flex}
+.glow{position:absolute;right:-220px;top:-220px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,#1f6f8b66,transparent 70%);animation:drift 8s linear both}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-80px,60px)}}
+.brand{position:absolute;left:96px;right:96px;top:56px;display:flex;justify-content:space-between;align-items:center;font-size:24px;z-index:2}
+.logo{display:flex;align-items:center;gap:14px;color:#fff;font-weight:800;letter-spacing:3px;font-size:26px}
+.logo i{display:inline-block;width:38px;height:38px;border-radius:9px;background:#f2b134;color:#0b1b33;font-style:normal;font-size:20px;text-align:center;line-height:38px;letter-spacing:0}
+.web{background:#13294b;border:2px solid #f2b134;color:#f2b134;padding:8px 20px;border-radius:30px;font-weight:700}
+.foot{position:absolute;left:96px;right:96px;bottom:70px;display:flex;justify-content:space-between;font-size:26px;color:#8fb3d1;border-top:2px solid #1f3a63;padding-top:26px}
+.foot b{color:#fff}
+.tag{font-size:28px;letter-spacing:6px;text-transform:uppercase;color:#f2b134;font-weight:700}
+.az{color:#8fb3d1}
+.up{animation:up .6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.fade{animation:fade .6s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.veil{position:absolute;inset:0;background:#0b1b33;pointer-events:none;z-index:9;animation:veil var(--d) linear both}
+@keyframes veil{0%{opacity:1}5%{opacity:0}95%{opacity:0}100%{opacity:1}}
+/* hook */
+.big{font-size:120px;font-weight:800;line-height:1;letter-spacing:-3px;margin-top:40px}
+.big em{font-style:normal;color:#f2b134}
+.hooksub{font-size:46px;font-weight:600;line-height:1.25;margin-top:40px}
+.hookaz{font-size:36px;margin-top:22px;line-height:1.3}
+/* mistake */
+.n{font-size:200px;font-weight:800;color:#13294b;position:absolute;right:90px;top:150px;line-height:1}
+.card{border-radius:20px;padding:40px 44px;margin-top:44px;position:relative}
+.lbl{font-size:26px;font-weight:800;letter-spacing:4px;margin-bottom:16px}
+.card p{font-size:58px;font-weight:700;line-height:1.2}
+.bad{background:#2a1830;border-left:10px solid #e0565b}
+.bad .lbl{color:#e0565b}
+.bad p{position:relative;display:inline}
+.strike{position:absolute;left:44px;top:118px;height:6px;background:#e0565b;border-radius:3px;width:0}
+.good{background:#10332f;border-left:10px solid #2bc4a0}
+.good .lbl{color:#2bc4a0}
+.good p b{color:#2bc4a0}
+.note{margin-top:44px;font-size:36px;line-height:1.35;font-weight:500}
+.note .az{display:block;margin-top:12px;font-size:32px}
+/* cta */
+.ctah{font-size:92px;font-weight:800;line-height:1.02;letter-spacing:-2px;margin-top:30px}
+.ctah span{display:block;font-size:46px;color:#8fb3d1;font-weight:600;margin-top:16px;letter-spacing:0}
+.list{margin-top:44px;display:flex;flex-direction:column;gap:16px}
+.list div{font-size:36px;font-weight:600;background:#13294b;border-radius:14px;padding:18px 28px}
+.list div small{color:#8fb3d1;font-weight:500;font-size:28px;margin-left:12px}
+.pill{display:inline-block;margin-top:40px;padding:16px 30px;border-radius:40px;background:#f2b134;color:#0b1b33;font-size:32px;font-weight:800;align-self:flex-start}
+.contact{font-size:34px;font-weight:700;margin-top:26px}
+.bad p{text-decoration:line-through 6px;text-decoration-color:transparent;animation:strike .4s 1.3s both}
+@keyframes strike{to{text-decoration-color:#e0565b}}
+.card.bad{animation:up .6s cubic-bezier(.2,.8,.2,1) .2s both,dim .5s 1.5s forwards}
+@keyframes dim{to{opacity:.6}}
+.s[data-x]{padding-top:270px}
+.card p{font-size:62px}
+</style></head><body>
+<section class="s" id="s0" data-d="4.5" style="--d:4.5s"><div class="veil"></div><div class="glow"></div><div class="brand"><span class="logo"><i>TA</i>TOP ACADEMY</span><span class="web">topacademy.az</span></div><div class="tag up">English for Supply Chain</div>
+<div class="big up" style="animation-delay:.25s">5 English<br>mistakes<br><em>buyers</em> make<br>every day</div>
+<p class="hooksub up" style="animation-delay:.9s">Spot them all? 👀</p>
+<p class="hookaz az up" style="animation-delay:1.3s">Satınalma işində hər gün edilən 5 ingilis dili səhvi</p><div class="foot"><span><b>Anar Abbasov</b> · English for Supply Chain</span><span><b>topacademy.az</b></span></div></section>
+<section class="s" id="s1" data-x="1" data-d="6.0" style="--d:6.0s"><div class="veil"></div><div class="glow"></div><div class="brand"><span class="logo"><i>TA</i>TOP ACADEMY</span><span class="web">topacademy.az</span></div><div class="tag up">Mistake 1 / 5 · Səhv 1 / 5</div>
+<div class="card bad up" style="animation-delay:.2s"><div class="lbl">✗ WRONG</div><p>Please revert to me by Friday.</p></div>
+<div class="card good up" style="animation-delay:2.1s"><div class="lbl">✓ RIGHT</div><p>Please <b>reply</b> by Friday.</p></div>
+<p class="note up" style="animation-delay:3.0s">“Revert” means go back to a previous state, not answer.<span class="az">“Revert” geri qayıtmaq deməkdir, cavab vermək yox.</span></p><div class="foot"><span><b>Anar Abbasov</b> · English for Supply Chain</span><span><b>topacademy.az</b></span></div></section>
+<section class="s" id="s2" data-x="1" data-d="6.0" style="--d:6.0s"><div class="veil"></div><div class="glow"></div><div class="brand"><span class="logo"><i>TA</i>TOP ACADEMY</span><span class="web">topacademy.az</span></div><div class="tag up">Mistake 2 / 5 · Səhv 2 / 5</div>
+<div class="card bad up" style="animation-delay:.2s"><div class="lbl">✗ WRONG</div><p>We will deliver until Monday.</p></div>
+<div class="card good up" style="animation-delay:2.1s"><div class="lbl">✓ RIGHT</div><p>We will deliver <b>by</b> Monday.</p></div>
+<p class="note up" style="animation-delay:3.0s">“By” = no later than. “Until” = continuously up to.<span class="az">“By” — ən gec bu tarixə qədər. “Until” — o vaxta qədər davamlı.</span></p><div class="foot"><span><b>Anar Abbasov</b> · English for Supply Chain</span><span><b>topacademy.az</b></span></div></section>
+<section class="s" id="s3" data-x="1" data-d="6.0" style="--d:6.0s"><div class="veil"></div><div class="glow"></div><div class="brand"><span class="logo"><i>TA</i>TOP ACADEMY</span><span class="web">topacademy.az</span></div><div class="tag up">Mistake 3 / 5 · Səhv 3 / 5</div>
+<div class="card bad up" style="animation-delay:.2s"><div class="lbl">✗ WRONG</div><p>Can you make us a discount?</p></div>
+<div class="card good up" style="animation-delay:2.1s"><div class="lbl">✓ RIGHT</div><p>Can you <b>give us</b> a discount?</p></div>
+<p class="note up" style="animation-delay:3.0s">Suppliers give or offer discounts. They don't make them.<span class="az">Endirim “give / offer” olunur, “make” yox.</span></p><div class="foot"><span><b>Anar Abbasov</b> · English for Supply Chain</span><span><b>topacademy.az</b></span></div></section>
+<section class="s" id="s4" data-x="1" data-d="6.0" style="--d:6.0s"><div class="veil"></div><div class="glow"></div><div class="brand"><span class="logo"><i>TA</i>TOP ACADEMY</span><span class="web">topacademy.az</span></div><div class="tag up">Mistake 4 / 5 · Səhv 4 / 5</div>
+<div class="card bad up" style="animation-delay:.2s"><div class="lbl">✗ WRONG</div><p>The shipment is delayed on 3 days.</p></div>
+<div class="card good up" style="animation-delay:2.1s"><div class="lbl">✓ RIGHT</div><p>The shipment is delayed <b>by</b> 3 days.</p></div>
+<p class="note up" style="animation-delay:3.0s">Use “by” to show the amount of change.<span class="az">Fərqin miqdarını göstərmək üçün “by” işlədilir.</span></p><div class="foot"><span><b>Anar Abbasov</b> · English for Supply Chain</span><span><b>topacademy.az</b></span></div></section>
+<section class="s" id="s5" data-x="1" data-d="6.0" style="--d:6.0s"><div class="veil"></div><div class="glow"></div><div class="brand"><span class="logo"><i>TA</i>TOP ACADEMY</span><span class="web">topacademy.az</span></div><div class="tag up">Mistake 5 / 5 · Səhv 5 / 5</div>
+<div class="card bad up" style="animation-delay:.2s"><div class="lbl">✗ WRONG</div><p>We need to do an order.</p></div>
+<div class="card good up" style="animation-delay:2.1s"><div class="lbl">✓ RIGHT</div><p>We need to <b>place</b> an order.</p></div>
+<p class="note up" style="animation-delay:3.0s">Orders are placed, not done or made.<span class="az">Sifariş “place” olunur.</span></p><div class="foot"><span><b>Anar Abbasov</b> · English for Supply Chain</span><span><b>topacademy.az</b></span></div></section>
+<section class="s" id="s6" data-x="1" data-d="6.5" style="--d:6.5s"><div class="veil"></div><div class="glow"></div><div class="brand"><span class="logo"><i>TA</i>TOP ACADEMY</span><span class="web">topacademy.az</span></div><div class="tag up">Speak like a pro · Peşəkar kimi danışın</div>
+<div class="ctah up" style="animation-delay:.2s">English for<br>Supply Chain<span>Təchizat Zənciri üçün İngilis Dili</span></div>
+<div class="list"><div class="up" style="animation-delay:.9s">✉️ Supplier emails <small>Təchizatçı yazışmaları</small></div>
+<div class="up" style="animation-delay:1.2s">🤝 Negotiations <small>Danışıqlar</small></div>
+<div class="up" style="animation-delay:1.5s">📞 Calls &amp; meetings <small>Zənglər və görüşlər</small></div></div>
+<div class="pill up" style="animation-delay:2.1s">📩 Enrolment open · Qeydiyyat açıqdır</div>
+<p class="contact up" style="animation-delay:2.5s">🌐 topacademy.az · 📱 +994 77 542 67 36</p><div class="foot"><span><b>Anar Abbasov</b> · English for Supply Chain</span><span><b>topacademy.az</b></span></div></section>
+</body></html>
