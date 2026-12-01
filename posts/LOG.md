@@ -5,3 +5,4 @@
 - 2026-12-01: "The 5 Rights of Procurement" single image (LinkedIn page, Instagram feed and story)
 - 2026-12-01: "Satınalmaçının bir günü" Azerbaijani comedy chat video, 9:16 (LinkedIn, Instagram reel and story)
 - 2026-12-02 (scheduled, approved by Anar): cartoon "Yük yoldadır!" (supplier on the beach), LinkedIn 18:00, Instagram reel and story 19:30
+- 2026-12-01 22:1x (Anar asked to post now): cartoon "Tender: expectation vs reality" (Fundamentals), LinkedIn, Instagram reel and story
