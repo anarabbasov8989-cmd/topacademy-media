@@ -7,3 +7,4 @@
 - 2026-12-02 (scheduled, approved by Anar): cartoon "Yük yoldadır!" (supplier on the beach), LinkedIn 18:00, Instagram reel and story 19:30
 - 2026-12-01 22:1x (Anar asked to post now): cartoon "Tender: expectation vs reality" (Fundamentals), LinkedIn, Instagram reel and story
 - 2026-12-02 (scheduled, approved by Anar): CIPS "CIPS in 30 seconds" video, LinkedIn 09:30, Instagram reel and story 12:00. ("5 English mistakes" dropped: already shared.)
+- 2026-12-02 (scheduled, approved by Anar): English for SC carousel "Ask your suppliers before they close" (8 holiday email phrases), LinkedIn 13:30 (PDF), Instagram 5-slide post and story 16:00
