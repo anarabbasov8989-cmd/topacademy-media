@@ -75,8 +75,9 @@ Buffer publishes from raw GitHub links:
 ## Queue of ready-made content
 **The content calendar Sheet is the source of truth for which post goes on which day and slot.** Ready-made files:
 - `posts/2026-12-02/yuk-yoldadir.mp4`: ALREADY SCHEDULED in Buffer for 2 Dec (LinkedIn 18:00, Instagram reel and story 19:30). Do not schedule it again.
-- `posts/2026-12-02/english-5-mistakes.mp4` (+ `-story.mp4` 9:16) (English for SC, 4:5 video, "5 English mistakes buyers make"): 2 Dec afternoon, awaiting approval.
-- `posts/2026-12-02/cips-path-to-mcips.mp4` (+ `-story.mp4` 9:16) (CIPS, 4:5 video, "CIPS in 30 seconds"): 2 Dec morning, awaiting approval.
+- `posts/2026-12-02/english-5-mistakes.mp4`: DO NOT USE. Anar says it was already shared.
+- `posts/2026-12-02/holiday-emails/` (English for SC carousel, "Ask your suppliers before they close": 8 holiday email phrases): replaces 5-mistakes on 2 Dec afternoon, awaiting approval.
+- `posts/2026-12-02/cips-path-to-mcips.mp4` (+ `-story.mp4` 9:16) (CIPS, 4:5 video, "CIPS in 30 seconds"): SCHEDULED 2 Dec (LinkedIn 09:30, Instagram reel + story 12:00).
 
 ## Ready list: fun videos (9:16, with music, rendered)
 Use these for the daily FUN slot, one per day and oldest first, and still get Anar's approval in the daily message. When one is used, move the file to posts/YYYY-MM-DD/, log it, and delete its line here. Also keep making NEW fun videos (`templates/fun_lib.py` and `templates/fun_make_examples.py` contain reusable chat, cartoon and types-series builders), so this list never runs out.
