@@ -12,3 +12,4 @@
 - 2026-12-03 (approved by Anar 09:30): CIPS carousel "CIPS Level 2 explained in 5 slides" (Middle Corridor growth angle), LinkedIn PDF posted 09:31 (late-approval rule), Instagram 5-slide post + story 12:00. Files: posts/2026-12-03/cips-l2/
 - 2026-12-03 (scheduled, approved by Anar): English for SC carousel "10 English phrases every buyer needs" (new mistakes slide: waiting for / information / discuss), LinkedIn 13:30 (PDF), Instagram post + story 16:00. Files: posts/2026-12-03/english-10/
 - 2026-12-03 (scheduled, approved by Anar): Fundamentals fun video "Dekabr. Satınalmaçının ən çətin ayı" (budget rush, "Bayramdan sonra"), LinkedIn 18:00, Instagram reel + story 19:30. File: posts/2026-12-03/fun-dekabr-budget-holidays.mp4
+- 2026-12-03 16:44 (Anar asked to post now, for a Meta ad boost): reel version of the December new-classes post, Instagram reel (shared to feed). File: posts/2026-12-03/reel-new-classes/new-classes-reel.mp4
