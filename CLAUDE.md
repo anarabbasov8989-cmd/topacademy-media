@@ -77,7 +77,7 @@ Buffer publishes from raw GitHub links:
 - `posts/2026-12-02/yuk-yoldadir.mp4`: ALREADY SCHEDULED in Buffer for 2 Dec (LinkedIn 18:00, Instagram reel and story 19:30). Do not schedule it again.
 - `posts/2026-12-02/english-5-mistakes.mp4`: DO NOT USE. Anar says it was already shared.
 - `posts/2026-12-02/holiday-emails/` (English for SC carousel, "Ask your suppliers before they close": 8 holiday email phrases): SCHEDULED 2 Dec (LinkedIn 13:30 as PDF, Instagram post + story 16:00).
-- 3 Dec (awaiting Anar's approval): `posts/2026-12-03/cips-l2/` (CIPS L2 carousel + story), `posts/2026-12-03/english-10/` (English 10 phrases; slide 4 mistakes replaced because the old ones were in the 1 Dec post), `posts/2026-12-03/fun-dekabr-budget-holidays.mp4`.
+- 3 Dec (APPROVED and in Buffer; do not schedule again): `posts/2026-12-03/cips-l2/` (CIPS L2 carousel + story), `posts/2026-12-03/english-10/` (English 10 phrases; slide 4 mistakes replaced because the old ones were in the 1 Dec post), `posts/2026-12-03/fun-dekabr-budget-holidays.mp4`.
 - `posts/2026-12-02/cips-path-to-mcips.mp4` (+ `-story.mp4` 9:16) (CIPS, 4:5 video, "CIPS in 30 seconds"): SCHEDULED 2 Dec (LinkedIn 09:30, Instagram reel + story 12:00).
 
 ## Ready list: fun videos (9:16, with music, rendered)

@@ -9,3 +9,6 @@
 - 2026-12-02 (scheduled, approved by Anar): CIPS "CIPS in 30 seconds" video, LinkedIn 09:30, Instagram reel and story 12:00. ("5 English mistakes" dropped: already shared.)
 - 2026-12-02 (scheduled, approved by Anar): English for SC carousel "Ask your suppliers before they close" (8 holiday email phrases), LinkedIn 13:30 (PDF), Instagram 5-slide post and story 16:00
 - 2026-12-02 11:26 (approved by Anar, posted now): "Dekabr qruplarına qeydiyyat başladı" new classes announcement with Anar photo, LinkedIn (EN first), Instagram feed and story (AZ first). Files: posts/2026-12-02/new-classes/
+- 2026-12-03 (approved by Anar 09:30): CIPS carousel "CIPS Level 2 explained in 5 slides" (Middle Corridor growth angle), LinkedIn PDF posted 09:31 (late-approval rule), Instagram 5-slide post + story 12:00. Files: posts/2026-12-03/cips-l2/
+- 2026-12-03 (scheduled, approved by Anar): English for SC carousel "10 English phrases every buyer needs" (new mistakes slide: waiting for / information / discuss), LinkedIn 13:30 (PDF), Instagram post + story 16:00. Files: posts/2026-12-03/english-10/
+- 2026-12-03 (scheduled, approved by Anar): Fundamentals fun video "Dekabr. Satınalmaçının ən çətin ayı" (budget rush, "Bayramdan sonra"), LinkedIn 18:00, Instagram reel + story 19:30. File: posts/2026-12-03/fun-dekabr-budget-holidays.mp4
