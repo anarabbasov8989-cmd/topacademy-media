@@ -77,11 +77,11 @@ Buffer publishes from raw GitHub links:
 - `posts/2026-12-02/yuk-yoldadir.mp4`: ALREADY SCHEDULED in Buffer for 2 Dec (LinkedIn 18:00, Instagram reel and story 19:30). Do not schedule it again.
 - `posts/2026-12-02/english-5-mistakes.mp4`: DO NOT USE. Anar says it was already shared.
 - `posts/2026-12-02/holiday-emails/` (English for SC carousel, "Ask your suppliers before they close": 8 holiday email phrases): SCHEDULED 2 Dec (LinkedIn 13:30 as PDF, Instagram post + story 16:00).
+- 3 Dec (awaiting Anar's approval): `posts/2026-12-03/cips-l2/` (CIPS L2 carousel + story), `posts/2026-12-03/english-10/` (English 10 phrases; slide 4 mistakes replaced because the old ones were in the 1 Dec post), `posts/2026-12-03/fun-dekabr-budget-holidays.mp4`.
 - `posts/2026-12-02/cips-path-to-mcips.mp4` (+ `-story.mp4` 9:16) (CIPS, 4:5 video, "CIPS in 30 seconds"): SCHEDULED 2 Dec (LinkedIn 09:30, Instagram reel + story 12:00).
 
 ## Ready list: fun videos (9:16, with music, rendered)
 Use these for the daily FUN slot, one per day and oldest first, and still get Anar's approval in the daily message. When one is used, move the file to posts/YYYY-MM-DD/, log it, and delete its line here. Also keep making NEW fun videos (`templates/fun_lib.py` and `templates/fun_make_examples.py` contain reusable chat, cartoon and types-series builders), so this list never runs out.
-- **USE FIRST (seasonal, post before ~20 Dec):** `ready/fun-dekabr-budget-holidays.mp4` (36 s): "Dekabr. Satınalmaçının ən çətin ayı". The boss says 50,000 AZN of budget must be spent by 31 Dec and delivered on 2 Jan; the supplier in a Santa hat says "Bayramdan sonra! 🎄😎"; falling snow. Lesson: ask suppliers for holiday schedules early, plan cut-off dates, spend the budget to plan, and remember Chinese New Year is next. It ends with "Yeni ildə yeni bacarıq". Question: "Sizin dekabrınız necə keçir? 😅👇"
 - `ready/fun-faktura-3way-match.mp4` (31 s): a Finance chat where PO says 100, invoice 120 and the warehouse received 80; lesson: the three-way match. Hook: "Faktura gəldi… Maliyyədən zəng gəlir 😬" Question: "Sizdə ən böyük fərq nə qədər olub? 👇"
 - `ready/fun-by-vs-until.mp4` (27 s): an English-course joke, "I will pay you until Friday" → the supplier wants to be paid every day; lesson: by vs until. English-first caption. Question: "Have you ever made this mistake? 😅"
 - `ready/fun-types-of-suppliers.mp4` (32 s): a follow-up series of 4 supplier types (“Yoldadır” ustası, Gizli qiymətçi, Kabus təchizatçı, Etibarlı tərəfdaş); lesson: evaluation criteria, KPIs, a strong contract. Post it after types-of-buyers. Question: "Sizinki hansıdır? 👇"
@@ -89,9 +89,7 @@ Use these for the daily FUN slot, one per day and oldest first, and still get An
 
 ## Ready list: educational carousels (4:5, 5 slides each)
 Each folder has slide PNGs (1–5) plus a PDF. LinkedIn: post the PDF as a `document` asset (title = carousel title, thumbnailUrl = slide 1 raw URL). Instagram: post as a multi-image `post` with slides 1–5, plus a 9:16 story of slide 1 (make it with the story-frame method: slide centred on navy, header and contact lines). Use one per EDUCATIONAL slot when no timelier topic is better; still get approval.
-- `ready/edu-cips-l2/`: "CIPS Level 2 explained in 5 slides" (who it's for, the 5 modules L2M1–L2M5 verified from cips.org, what you get, the L2M1 December call to action)
 - `ready/edu-incoterms/`: "EXW vs FOB vs DDP": Incoterms® 2020 made simple, with a pro tip ("FOB Poti Incoterms® 2020") and the note that ICC has started work towards Incoterms 2030 (verified Dec 2026 via DHL/ICC)
-- `ready/edu-english-10/`: "10 English phrases every buyer needs" plus 3 mistakes to avoid, with the English for Supply Chain call to action
 
 ## Content calendar (Sheet), keep it updated
 Anar's timetable is a Claude Sheet: https://claude.ai/artifact/348kRrZMB6ed4yothka9Ms (artifact id `10a248b2-c3a6-44bc-aa69-5dd37bda6f72`, sheet "Calendar").
