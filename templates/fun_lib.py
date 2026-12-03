@@ -1,6 +1,6 @@
 import subprocess, os, re
 from playwright.sync_api import sync_playwright
-HEAD=open('/home/claude/fun/head.html').read()
+HEAD=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'fun_head.html')).read()
 SK='#f2c58f'
 def d(x): return f'style="animation-delay:{x}s"'
 brand='<div class="glow"></div><div class="brand"><span class="logo"><i>TA</i>TOP ACADEMY</span><span class="web">topacademy.az</span></div>'
@@ -66,23 +66,23 @@ def build(path,scenes,extra_css=''):
         h+=f'<section class="s {cls}" id="s{k}" data-d="{dd}" style="--d:{dd}s"><div class="veil"></div>{brand}{body}{foot}</section>\n'
     h=re.sub(r'style="(animation-delay:[\d.]+s)" style="',r'style="\1;',h)
     open(path,'w').write(h+'</body></html>')
-def stills(path,times,out):
+def stills(path,times,out,W=1080,H=1920):
     from PIL import Image
     with sync_playwright() as p:
         b=p.chromium.launch(executable_path="/usr/bin/google-chrome")
-        pg=b.new_page(viewport={"width":1080,"height":1920}); pg.goto("file://"+path); pg.wait_for_timeout(400)
+        pg=b.new_page(viewport={"width":W,"height":H}); pg.goto("file://"+path); pg.wait_for_timeout(400)
         ims=[]
         for k,t in times:
             pg.evaluate(f"""(()=>{{document.querySelectorAll('section').forEach(s=>s.classList.remove('on'));document.getElementById('s{k}').classList.add('on');document.getAnimations().forEach(a=>{{a.pause();a.currentTime={t*1000}}})}})()""")
             pg.screenshot(path='/tmp/_s.png'); ims.append(Image.open('/tmp/_s.png').copy())
         b.close()
-    w=Image.new('RGB',(1080*len(ims),1920)); [w.paste(im,(i*1080,0)) for i,im in enumerate(ims)]
-    w.resize((450*len(ims),800)).save(out)
-def render(path,out):
+    w=Image.new('RGB',(W*len(ims),H)); [w.paste(im,(i*1080,0)) for i,im in enumerate(ims)]
+    w.resize((450*len(ims),int(450*H/W))).save(out)
+def render(path,out,W=1080,H=1920):
     wd=os.path.dirname(path); parts=[]
     with sync_playwright() as p:
         b=p.chromium.launch(executable_path="/usr/bin/google-chrome")
-        pg=b.new_page(viewport={"width":1080,"height":1920}); pg.goto("file://"+path); pg.wait_for_timeout(400)
+        pg=b.new_page(viewport={"width":W,"height":H}); pg.goto("file://"+path); pg.wait_for_timeout(400)
         n=pg.evaluate("document.querySelectorAll('section').length")
         for k in range(n):
             dd=pg.evaluate(f"""(()=>{{document.querySelectorAll('section').forEach(s=>s.classList.remove('on'));const s=document.getElementById('s{k}');s.classList.add('on');document.getAnimations().forEach(a=>a.pause());return parseFloat(s.dataset.d)}})()""")
