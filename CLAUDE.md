@@ -68,7 +68,7 @@ Buffer publishes from raw GitHub links:
    Keep them 20–35 s, vertical 9:16, with big text, emoji, pop-in animations and the shake effect on the punchline. Mainly Azerbaijani with small English subtitles, or English-first for English-course jokes. Never mock real companies or people.
 2. Make the media: a feed version plus a 9:16 story version (for videos, the same 9:16 video can serve as reel and story).
 3. Commit to `posts/YYYY-MM-DD/` and push to main.
-4. Send Anar all 3 posts of the day (media plus full captions, labelled by course and slot) in one message, with the exact plan (channels and times). Ask for "approved", or let him approve or change each post separately. Before making a post, check Buffer (list_posts) for anything already scheduled that day so you never double-book a slot.
+4. Send Anar all 3 posts of the day (media plus full captions, labelled by course and slot) in one message, with the exact plan (channels and times). Ask for "approved", or let him approve or change each post separately. **If he doesn't reply, remind him TWICE more (Anar's request, 4 Dec):** about 1 hour after the approval message and again about 2 hours after that, each time with a message and a phone notification saying the posts are still waiting and which slots are next. Cancel the reminders once he replies. Before making a post, check Buffer (list_posts) for anything already scheduled that day so you never double-book a slot.
 5. After approval, create the Buffer posts, then confirm with the links.
 6. Append a line to `posts/LOG.md`.
 
