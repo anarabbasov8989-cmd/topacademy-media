@@ -79,13 +79,13 @@ Buffer publishes from raw GitHub links:
 - `posts/2026-12-02/holiday-emails/` (English for SC carousel, "Ask your suppliers before they close": 8 holiday email phrases): SCHEDULED 2 Dec (LinkedIn 13:30 as PDF, Instagram post + story 16:00).
 - 3 Dec (APPROVED and in Buffer; do not schedule again): `posts/2026-12-03/cips-l2/` (CIPS L2 carousel + story), `posts/2026-12-03/english-10/` (English 10 phrases; slide 4 mistakes replaced because the old ones were in the 1 Dec post), `posts/2026-12-03/fun-dekabr-budget-holidays.mp4`.
 - 4 Dec: `posts/2026-12-04/fun-by-vs-until.mp4` SCHEDULED 4 Dec (LinkedIn 18:00, Instagram reel + story 19:30). NOT yet posted, moved in the calendar: `posts/2026-12-04/incoterms/` (Sat 5 Dec afternoon) and `posts/2026-12-04/cips-l2m1/` (Mon 7 Dec morning). Captions in `posts/2026-12-04/captions.md`.
+- 5 Dec (APPROVED and in Buffer; do not schedule again): `posts/2026-12-05/chasing-deliveries/` (English, LinkedIn 10:50 + Instagram 12:00), `posts/2026-12-04/incoterms/` (13:30 / 16:00), `posts/2026-12-05/fun-types-of-buyers.mp4` (18:00 / 19:30). Captions in `posts/2026-12-05/captions.md`.
 - `posts/2026-12-02/cips-path-to-mcips.mp4` (+ `-story.mp4` 9:16) (CIPS, 4:5 video, "CIPS in 30 seconds"): SCHEDULED 2 Dec (LinkedIn 09:30, Instagram reel + story 12:00).
 
 ## Ready list: fun videos (9:16, with music, rendered)
 Use these for the daily FUN slot, one per day and oldest first, and still get Anar's approval in the daily message. When one is used, move the file to posts/YYYY-MM-DD/, log it, and delete its line here. Also keep making NEW fun videos (`templates/fun_lib.py` and `templates/fun_make_examples.py` contain reusable chat, cartoon and types-series builders), so this list never runs out.
 - `ready/fun-faktura-3way-match.mp4` (31 s): a Finance chat where PO says 100, invoice 120 and the warehouse received 80; lesson: the three-way match. Hook: "Faktura gəldi… Maliyyədən zəng gəlir 😬" Question: "Sizdə ən böyük fərq nə qədər olub? 👇"
 - `ready/fun-types-of-suppliers.mp4` (32 s): a follow-up series of 4 supplier types (“Yoldadır” ustası, Gizli qiymətçi, Kabus təchizatçı, Etibarlı tərəfdaş); lesson: evaluation criteria, KPIs, a strong contract. Post it after types-of-buyers. Question: "Sizinki hansıdır? 👇"
-- `ready/fun-types-of-buyers.mp4` (31 s): a character series of 4 types (Endirim ovçusu, Excel sehrbazı, Son dəqiqə qəhrəmanı, Strateji satınalmaçı). Question: "Siz hansısınız? 👇" Great for comments.
 
 ## Ready list: educational carousels (4:5, 5 slides each)
 Each folder has slide PNGs (1–5) plus a PDF. LinkedIn: post the PDF as a `document` asset (title = carousel title, thumbnailUrl = slide 1 raw URL). Instagram: post as a multi-image `post` with slides 1–5, plus a 9:16 story of slide 1 (make it with the story-frame method: slide centred on navy, header and contact lines). Use one per EDUCATIONAL slot when no timelier topic is better; still get approval.

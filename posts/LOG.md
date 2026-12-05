@@ -16,3 +16,6 @@
 - 2026-12-04 09:42 (Anar asked to post now): CIPS results day "Lentiniz Pass paylaşımları ilə doludur?" (Anar's own design and captions, AZ first), LinkedIn page + Instagram feed. File: posts/2026-12-04/cips-results-day/cips-results-day.png
 - 2026-12-04 (approved by Anar 17:47): English for SC fun video "By vs until", LinkedIn 18:00, Instagram reel + story 19:30. File: posts/2026-12-04/fun-by-vs-until.mp4
 - 2026-12-04: CIPS L2M1 carousel and Incoterms carousel NOT posted (approval came late); moved to Mon 7 Dec (L2M1) and Sat 5 Dec (Incoterms) in the calendar. Faktura video moved from 5 Dec to 10 Dec.
+- 2026-12-05 (approved by Anar 10:40): English for SC carousel "Your delivery is late. Now what?" (6 phrases for chasing late deliveries), LinkedIn 10:50 as PDF (Anar's exception for the missed 09:30 slot), Instagram 5-slide post + story 12:00. Files: posts/2026-12-05/chasing-deliveries/
+- 2026-12-05 (approved by Anar): Fundamentals carousel "EXW vs FOB vs DDP (Incoterms 2020)", LinkedIn 13:30 (PDF), Instagram post + story 16:00. Files: posts/2026-12-04/incoterms/
+- 2026-12-05 (approved by Anar): CIPS fun video "Satınalmaçı növləri" (types of buyers), LinkedIn 18:00, Instagram reel + story 19:30. File: posts/2026-12-05/fun-types-of-buyers.mp4
