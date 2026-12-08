@@ -14,7 +14,7 @@ Your system says 120. The shelf says 112. Welcome to the year-end stock count. �
 
 📊 Report two numbers: variance (counted − system) and stock accuracy (lines with no variance ÷ lines counted).
 
-Why now? Lunar New Year begins on 6 February 2027, and factories across Asia close around it. A clean count tells you exactly what to order before then. (Source: C.H. Robinson, Dec 2026 freight update)
+Why now? Lunar New Year begins on 6 February 2027, and factories across Asia close around it. A clean count tells you exactly what to order before then. (Source: C.H. Robinson)
 
 What was the biggest surprise in your last stock count? 👇
 
@@ -31,8 +31,6 @@ Dekabrda düzgün saymaq, yanvarda düzgün sifariş etmək üçün 5 məsləhə
 3️⃣ Cüt-cüt və "kor" sayın: sayanlar sistemdəki rəqəmi görmür.
 4️⃣ Böyük fərqləri yenidən sayın: əvvəlcə bahalı mallar.
 5️⃣ Səbəbi tapın: zədəli malı silin, prosesi düzəldin, sifariş səviyyələrini yeniləyin.
-
-📊 İki rəqəm hesablayın: fərq (sayılan − sistemdəki) və dəqiqlik (fərqsiz mövqelər ÷ sayılan mövqelər).
 
 Niyə indi? Çin Yeni ili 6 fevral 2027-də başlayır və Asiya fabrikləri bu dövrdə bağlanır. Dəqiq sayım nəyi vaxtında sifariş etməli olduğunuzu göstərir. (Mənbə: C.H. Robinson)
 

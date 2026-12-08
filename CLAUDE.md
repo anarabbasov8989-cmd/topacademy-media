@@ -80,6 +80,7 @@ Buffer publishes from raw GitHub links:
 - 3 Dec (APPROVED and in Buffer; do not schedule again): `posts/2026-12-03/cips-l2/` (CIPS L2 carousel + story), `posts/2026-12-03/english-10/` (English 10 phrases; slide 4 mistakes replaced because the old ones were in the 1 Dec post), `posts/2026-12-03/fun-dekabr-budget-holidays.mp4`.
 - 4 Dec: `posts/2026-12-04/fun-by-vs-until.mp4` SCHEDULED 4 Dec (LinkedIn 18:00, Instagram reel + story 19:30). NOT yet posted, moved in the calendar: `posts/2026-12-04/incoterms/` (Sat 5 Dec afternoon) and `posts/2026-12-04/cips-l2m1/` (Mon 7 Dec morning). Captions in `posts/2026-12-04/captions.md`.
 - 5 Dec (APPROVED and in Buffer; do not schedule again): `posts/2026-12-05/chasing-deliveries/` (English, LinkedIn 10:50 + Instagram 12:00), `posts/2026-12-04/incoterms/` (13:30 / 16:00), `posts/2026-12-05/fun-types-of-buyers.mp4` (18:00 / 19:30). Captions in `posts/2026-12-05/captions.md`.
+- 8 Dec (APPROVED and in Buffer; do not schedule again): `posts/2026-12-08/stock-count/` (Fundamentals 09:30 / 12:00), `posts/2026-12-08/out-of-office/` (English 13:30 / 16:00), `posts/2026-12-08/fun-types-of-suppliers.mp4` (CIPS 18:00 / 19:30). Captions in `posts/2026-12-08/captions.md`.
 - `posts/2026-12-02/cips-path-to-mcips.mp4` (+ `-story.mp4` 9:16) (CIPS, 4:5 video, "CIPS in 30 seconds"): SCHEDULED 2 Dec (LinkedIn 09:30, Instagram reel + story 12:00).
 
 ## Ready list: fun videos (9:16, with music, rendered)
