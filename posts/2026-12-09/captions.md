@@ -50,6 +50,47 @@ Təchizatçılarınız bayram bağlanma tarixlərini artıq göndəriblər? 👇
 
 #Procurement #ChineseNewYear #LeadTime #SupplyChain #Sourcing #Baku #Azerbaijan
 
+### Instagram version (shortened: the full caption is over 2,200 characters)
+
+Chinese New Year 2027 is on 6 February, 11 days earlier than this year. If you buy from Asia, your real deadline is this month. 🧧
+
+⏳ Some factories stop 1–3 weeks before the holiday, and many are not fully back until after 20 February (SEKO Logistics, via The Loadstar).
+
+5 steps for buyers:
+1️⃣ Map what you buy from Asia.
+2️⃣ Ask suppliers for their shutdown dates now.
+3️⃣ Bring your POs forward: order before New Year's Eve.
+4️⃣ Book freight 3–4 weeks ahead.
+5️⃣ Add 1–2 weeks of buffer.
+
+📅 Goods must leave by 15 January and production takes 3 weeks? Confirm the PO by about 25 December.
+
+Have your suppliers sent their shutdown dates yet? 👇
+
+Procurement & Supply Fundamentals, based on my book "Procurement and Supply in 20 Steps", starts in December. For beginners. 💰 230 AZN (regular 250 AZN)
+📩 topacademy.az · WhatsApp +994 77 542 67 36
+
+🇦🇿
+Çin Yeni ili 2027-də 6 fevraldadır, bu ildən 11 gün tez. Asiyadan alırsınızsa, real son tarix bu aydır. 🧧
+
+⏳ Bəzi fabriklər bayramdan 1–3 həftə əvvəl dayanır, çoxu 20 fevraldan sonra tam qayıdır (SEKO Logistics, The Loadstar).
+
+Satınalmaçı üçün 5 addım:
+1️⃣ Asiyadan aldığınız malları siyahıya alın.
+2️⃣ Bağlanma tarixlərini indi soruşun.
+3️⃣ Sifarişləri Yeni ildən əvvəl verin.
+4️⃣ Yükdaşımanı 3–4 həftə əvvəl bron edin.
+5️⃣ 1–2 həftə ehtiyat vaxt əlavə edin.
+
+📅 Mal 15 yanvara qədər çıxmalıdır, istehsal 3 həftədir? Sifarişi təxminən 25 dekabra qədər təsdiqləyin.
+
+Təchizatçılarınız bağlanma tarixlərini göndəriblər? 👇
+
+"Satınalma və Təchizat 20 addımda" kitabıma əsaslanan Satınalma və Təchizatın Əsasları kursu dekabrda başlayır. 💰 230 AZN (adi qiymət 250 AZN)
+📩 topacademy.az · WhatsApp +994 77 542 67 36
+
+#Procurement #ChineseNewYear #LeadTime #SupplyChain #Baku #Azerbaijan
+
 ## 2. CIPS · Afternoon (LinkedIn 13:30 PDF · Instagram 16:00 carousel + story)
 Files: posts/2026-12-09/cips-which-level/ (slides 1–5, cips-which-level.pdf, cips-which-level-story.png)
 
