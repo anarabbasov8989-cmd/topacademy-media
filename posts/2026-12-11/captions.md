@@ -77,27 +77,30 @@ Top Academy-də Təchizat Zənciri üçün İngilis Dili: hesabat, yazışma, z�
 
 #EnglishForSupplyChain #BusinessEnglish #Procurement #YearEnd #Baku #TopAcademy
 
-## Evening (fun) · CIPS · "28 dekabr. Müdir büdcə tapdı…" (LinkedIn 18:00 · Instagram reel + story 19:30)
+## Evening (fun) · CIPS · "Satınalmaçı nə iş görür?" (what people think vs reality) (LinkedIn 18:00 · Instagram reel + story 19:30)
 
-28 dekabr. Müdir: "Büdcədə 50 000 AZN qalıb, 31-ə qədər xərcləyin!" 💰😬
-Satınalmaçı: "Bütün təchizatçılar artıq tətildədir…" 🎄🫠
+Satınalmaçı nə iş görür? 🤔 Düşüncə vs Reallıq 😂
 
-"Use it or lose it" pis satınalmadır. Xərcləri il boyu planlayın, lazım olanı alın, qalanı yox, və maliyyə ilə dekabrdan əvvəl danışın.
+Dostlarım düşünür: bütün günü alış-veriş edirəm 🛍️
+Müdirim düşünür: bir zəng, endirim hazırdır 📞
+Maliyyə düşünür: sadəcə pul xərcləyirəm 💸
+Reallıq: 3 tender, 2 müqavilə, 1 gecikən yük və 47 açıq sifariş 🫠
 
-Sizdə də belə olub? 👇
+Satınalma = dəyər yaratmaq: doğru təchizatçını seçmək, qiymətə yox, ümumi xərcə baxmaq və riski vaxtında idarə etmək.
 
-Büdcə, planlaşdırma və dəyər yaratmağı CIPS 2-ci səviyyədə öyrənin. Top Academy, CIPS Approved Study Centre, Bakı. İlk modul L2M1 dekabrda başlayır.
+Sizin haqqınızda nə düşünürlər? 👇
+
+Bunu peşəkar səviyyədə CIPS 2-ci səviyyədə öyrənin. Top Academy, CIPS Approved Study Centre, Bakı. İlk modul L2M1 dekabrda başlayır. Qeydiyyat açıqdır.
 🌐 topacademy.az · 📱 WhatsApp +994 77 542 67 36
 
 🇬🇧
-28 December. The boss: "We have 50,000 AZN left in the budget. Spend it by the 31st!" 💰😬
-The buyer: "All the suppliers are already on holiday…" 🎄🫠
+What does a buyer actually do? 🤔
+My friends think: shopping all day 🛍️ My boss thinks: one call and the discount is done 📞 Finance thinks: I just spend money 💸
+Reality: 3 tenders, 2 contracts, 1 late delivery and 47 open POs 🫠
 
-"Use it or lose it" is bad buying. Plan spend across the year, buy what you need (not what's left), and talk to finance before December.
+Procurement is about value: the right supplier, total cost (not just price) and managing risk before it hits. What do people think YOU do? 👇
 
-Has this happened to you? 👇
-
-Learn budgeting, planning and value-for-money buying in CIPS Level 2 at Top Academy, a CIPS Approved Study Centre in Baku. First module L2M1 starts in December. Enrolment open.
+Learn it the professional way in CIPS Level 2 at Top Academy, a CIPS Approved Study Centre in Baku. First module L2M1 starts in December. Enrolment open.
 🌐 topacademy.az · 📱 WhatsApp +994 77 542 67 36
 
-#CIPS #Procurement #Budget #YearEnd #Satınalma #Baku #TopAcademy
+#CIPS #Procurement #ProcurementLife #Satınalma #Baku #TopAcademy
