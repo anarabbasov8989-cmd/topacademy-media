@@ -88,9 +88,9 @@ Top Academy-də CIPS 2-ci səviyyə (CIPS tərəfindən təsdiq edilmiş tədris
 
 Satınalmaçının Yeni il qərarları 🎄 vs reallıq 😂
 
-Qərar #1: Bütün sifarişləri vaxtında verəcəyəm 😇 → 2 yanvar: "TƏCİLİ lazımdır!" 🔥
-Qərar #2: Hər alış üçün 3 təklif alacağam 📑 → Bazarda cəmi 1 təchizatçı var 🫠
-Qərar #3: Bütün e-poçtlara həmin gün cavab verəcəyəm 📧 → Inbox: 1 248 oxunmamış 📩
+Qərar 1: Bütün sifarişləri vaxtında verəcəyəm 😇 → 2 yanvar: "TƏCİLİ lazımdır!" 🔥
+Qərar 2: Hər alış üçün 3 təklif alacağam 📑 → Bazarda cəmi 1 təchizatçı var 🫠
+Qərar 3: Bütün e-poçtlara həmin gün cavab verəcəyəm 📧 → Inbox: 1 248 oxunmamış 📩
 
 Qərar yox, sistem lazımdır: tələbatı və tədarük müddətini planlayın, yeni təchizatçılar tapın, prioritetləri müəyyən edin.
 
