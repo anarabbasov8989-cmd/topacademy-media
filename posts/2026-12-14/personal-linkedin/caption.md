@@ -24,12 +24,14 @@ The only real excuse is not starting. 😉
 
 Which "but…" is holding you back? 👇
 
-I teach CIPS Level 2 at Top Academy, a CIPS Approved Study Centre in Baku. Module L2M1 starts in December. I also teach Procurement & Supply Fundamentals and English for Supply Chain.
+I teach all CIPS levels, from Level 2 to Level 6, at Top Academy, a CIPS Approved Study Centre in Baku. Whichever level you need, message me and we'll find your starting point. I also teach Procurement & Supply Fundamentals and English for Supply Chain.
 📩 Message me · topacademy.az · WhatsApp +994 77 542 67 36
 
 🇦🇿
 CIPS-ə başlamaq istəyirsiniz, amma…? 🤔
 Təcrübə yoxdur, vaxt yoxdur, ingilis dili zəifdir… Hər birinin cavabı var. Yeganə real bəhanə: başlamamaq. 😉
 Sizi nə saxlayır? 👇
+
+CIPS-in bütün səviyyələrini (2-dən 6-ya qədər) tədris edirəm. Hansı səviyyə lazımdırsa, yazın.
 
 #CIPS #Procurement #SupplyChain #CareerGrowth #Baku #Azerbaijan

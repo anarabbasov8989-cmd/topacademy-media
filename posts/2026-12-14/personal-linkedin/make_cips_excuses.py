@@ -51,7 +51,7 @@ exc(5, 'Is it recognised outside the UK?', 'Britaniyadan kənarda tanınırmı?'
 <img class="ph pop" src="{PH}" style="width:260px;height:260px">
 <h2 class="up" {d(.4)} style="font-size:60px;margin-top:26px">Anar Abbasov</h2>
 <p class="up" {d(.7)} style="font-size:32px;color:#8fb3d1;margin-top:8px;font-weight:600">CIPS Programme Manager &amp; Lead Instructor<br>Top Academy · CIPS Approved Study Centre, Baku</p>
-<p class="up" {d(1.3)} style="font-size:38px;font-weight:800;margin-top:30px;color:#f2b134">CIPS Level 2 · L2M1 starts in December</p>
+<p class="up" {d(1.3)} style="font-size:40px;font-weight:800;margin-top:30px;color:#f2b134">All CIPS levels, from 2 to 6 🎓<span class="en" style="display:block;font-size:28px;margin-top:6px;color:#fff;font-weight:600">Whichever level you need, I teach it<br>Hansı səviyyə lazımdırsa, tədris edirəm</span></p>
 <p class="up" {d(1.7)} style="font-size:28px;color:#8fb3d1;margin-top:12px">Also: Procurement &amp; Supply Fundamentals · English for Supply Chain</p>
 <div class="pill pop" {d(2.3)} style="margin-top:30px;padding:22px 40px"><b style="font-size:42px">📩 Message me to join</b><span style="font-size:30px">WhatsApp +994 77 542 67 36</span></div></div>''', 'mid'),
 ]
