@@ -92,6 +92,7 @@ Goal: whenever his connections think of CIPS, they think of Anar (instructor) an
 - 5 Dec (APPROVED and in Buffer; do not schedule again): `posts/2026-12-05/chasing-deliveries/` (English, LinkedIn 10:50 + Instagram 12:00), `posts/2026-12-04/incoterms/` (13:30 / 16:00), `posts/2026-12-05/fun-types-of-buyers.mp4` (18:00 / 19:30). Captions in `posts/2026-12-05/captions.md`.
 - 8 Dec (APPROVED and in Buffer; do not schedule again): `posts/2026-12-08/stock-count/` (Fundamentals 09:30 / 12:00), `posts/2026-12-08/out-of-office/` (English 13:30 / 16:00), `posts/2026-12-08/fun-types-of-suppliers.mp4` (CIPS 18:00 / 19:30). Captions in `posts/2026-12-08/captions.md`.
 - 10 Dec (APPROVED and in Buffer; do not schedule again): `posts/2026-12-10/supplier-review/` (CIPS 09:30 / 12:00), `posts/2026-12-10/price-increase/` (English 13:30 / 16:00), `posts/2026-12-10/fun-faktura-3way-match.mp4` (Fundamentals 18:00 / 19:30). Captions in `posts/2026-12-10/captions.md`.
+- **Sat 19 Dec CIPS slot is ALREADY SCHEDULED in Buffer** (Anar approved 17 Dec): "What is CIPS? The complete guide", `posts/2026-12-17/personal-linkedin/` (LinkedIn 13:30, Instagram post + story 16:00). On 19 Dec prepare only the Fundamentals and English posts.
 - `posts/2026-12-02/cips-path-to-mcips.mp4` (+ `-story.mp4` 9:16) (CIPS, 4:5 video, "CIPS in 30 seconds"): SCHEDULED 2 Dec (LinkedIn 09:30, Instagram reel + story 12:00).
 
 ## Ready list: fun videos (9:16, with music, rendered)
