@@ -72,6 +72,15 @@ Buffer publishes from raw GitHub links:
 5. After approval, create the Buffer posts, then confirm with the links.
 6. Append a line to `posts/LOG.md`.
 
+## Anar's personal LinkedIn: "CIPS with Anar" (Anar's request, 17 Dec: daily)
+Goal: whenever his connections think of CIPS, they think of Anar (instructor) and Top Academy (the centre).
+- Each posting day (Mon-Sat), add ONE extra draft to the morning message, after the 3 page posts and clearly labelled "Your personal LinkedIn": an informative CIPS post in Anar's first-person voice.
+- His personal profile is NOT connected to Buffer. Never schedule it on the Top Academy page: Anar posts it himself, and it needs no "approved".
+- Image: `templates/personal_cips_card.py` (same look every day: real Top Academy logo, CIPS Approved Centre logo, his photo, "CIPS with Anar · #N"). Save to `posts/YYYY-MM-DD/personal-linkedin/` with caption.md. Increase the number each time.
+- Teach first, sell last: one idea, a question for comments, then one line naming Top Academy as a CIPS Approved Study Centre. No prices. English first, short Azerbaijani part, 3-5 hashtags. Verify facts on cips.org. Do not invent personal stories or student results.
+- Use a different CIPS angle from that day's page post. Done: 14 Dec video "Want to start CIPS, but...?"; #1 "What is CIPS? In 60 seconds" (17 Dec).
+- Next ideas: #2 the 5 Rights of procurement with a simple example · #3 what MCIPS means on a business card · #4 which level fits you · #5 what a CIPS exam looks like (check cips.org) · #6 the CIPS Code of Conduct in plain words · #7 a CIPS term explained: total cost of ownership.
+
 ## Queue of ready-made content
 **The content calendar Sheet is the source of truth for which post goes on which day and slot.** Ready-made files:
 - `posts/2026-12-02/yuk-yoldadir.mp4`: ALREADY SCHEDULED in Buffer for 2 Dec (LinkedIn 18:00, Instagram reel and story 19:30). Do not schedule it again.
