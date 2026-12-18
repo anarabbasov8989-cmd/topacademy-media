@@ -1,8 +1,8 @@
-# Personal LinkedIn: "One exam period. 4. 6. 3." (Anar's own CIPS exam results, as he stated them on 18 Dec). Image: one-exam-period.png
+# Personal LinkedIn: "I passed 13 CIPS exams in just 3 exam periods" (Anar's own CIPS exam results, as he stated them on 18 Dec). Image: cips-13-exams.png
 
-"Is it even possible to pass several CIPS exams in one exam period?" 🤔
+I passed 13 CIPS exams in just 3 exam periods. 🎓
 
-People ask me this a lot. So here is my answer, from my own CIPS journey:
+"Is that even possible?" People ask me this a lot. So here is how it looked in my own CIPS journey (an exam period is one CIPS exam window, and CIPS runs up to 6 a year):
 
 📘 Diploma (Level 4): 4 exams in one exam period
 📗 Advanced Diploma (Level 5): 6 exams in one exam period
@@ -21,9 +21,9 @@ And a question for my network: what stops people from starting CIPS? Time, cost,
 I teach CIPS at Top Academy, a CIPS Approved Study Centre in Baku.
 
 🇦🇿
-"Bir imtahan dövründə bir neçə CIPS imtahanı vermək mümkündürmü?" 🤔
+Cəmi 3 imtahan dövründə 13 CIPS imtahanı verdim. 🎓
 
-Öz təcrübəmdən cavab: bir imtahan dövründə Diplom (4-cü səviyyə) üzrə 4, Qabaqcıl Diplom (5-ci səviyyə) üzrə 6, Peşəkar Diplom (6-cı səviyyə) üzrə 3 imtahan verdim.
+Öz təcrübəmdən: bir imtahan dövründə Diplom (4-cü səviyyə) üzrə 4, Qabaqcıl Diplom (5-ci səviyyə) üzrə 6, Peşəkar Diplom (6-cı səviyyə) üzrə 3 imtahan verdim.
 
 Bunu öyünmək üçün yox, bunu deyirəm ki, CIPS-in "illərlə çəkdiyini" düşünüb başlamayanlar çoxdur. Aydın plan və imtahanların necə işlədiyini bilmək lazımdır. Dərslərimdə məhz bunu öyrədirəm.
 
