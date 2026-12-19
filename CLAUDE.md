@@ -37,7 +37,7 @@ Buffer publishes from raw GitHub links:
   | Afternoon | 13:30 | 16:00 |
   | Evening (fun) | 18:00 | 19:30 |
   Use mode `customScheduled` with a `+04:00` dueAt. Do NOT use the Buffer queue, because its default slots include night times Anar rejected. Never post at night.
-- **ONE APPROVAL PER DAY.** Each morning send all 3 posts in ONE message. When Anar replies "approved", schedule ALL of that day's posts (LinkedIn, Instagram feed/reel and stories) at once and do not ask again for any of them. If he approves only some, or asks for changes, schedule the approved ones, revise the rest, and ask only about those.
+- **ONE APPROVAL PER DAY, THE EVENING BEFORE** (Anar's request, 19 Dec: he often missed morning messages). The daily task runs at about 18:37 Baku, Sunday to Friday, and sends all 3 of the NEXT posting day's posts in ONE message. When Anar replies "approved", schedule ALL of that day's posts (LinkedIn, Instagram feed/reel and stories) at once and do not ask again for any of them. If he approves only some, or asks for changes, schedule the approved ones, revise the rest, and ask only about those.
 - Buffer free plan: at most 10 scheduled posts per channel at a time. One day is 3 LinkedIn and up to 6 Instagram (3 feed + 3 stories), so schedule one day at a time.
 - If approval arrives after a slot has passed: publish that channel now if it's between 08:00 and 21:00 Baku time; otherwise schedule it for the same time the next day.
 - **NEVER publish or schedule anything without Anar's explicit approval** of that day's post.
@@ -68,13 +68,13 @@ Buffer publishes from raw GitHub links:
    Keep them 20–35 s, vertical 9:16, with big text, emoji, pop-in animations and the shake effect on the punchline. Mainly Azerbaijani with small English subtitles, or English-first for English-course jokes. Never mock real companies or people.
 2. Make the media: a feed version plus a 9:16 story version (for videos, the same 9:16 video can serve as reel and story).
 3. Commit to `posts/YYYY-MM-DD/` and push to main.
-4. Send Anar all 3 posts of the day (media plus full captions, labelled by course and slot) in one message, with the exact plan (channels and times). Ask for "approved", or let him approve or change each post separately. **If he doesn't reply, remind him TWICE more (Anar's request, 4 Dec):** about 1 hour after the approval message and again about 2 hours after that, each time with a message and a phone notification saying the posts are still waiting and which slots are next. Cancel the reminders once he replies. Before making a post, check Buffer (list_posts) for anything already scheduled that day so you never double-book a slot.
+4. The evening before (about 18:37 Baku), send Anar all 3 posts for the next posting day (media plus full captions, labelled by course and slot) in one message, with the exact plan (weekday, date, channels and times). Ask for "approved", or let him approve or change each post separately. **If he doesn't reply, remind him TWICE more (Anar's request, 4 Dec; times changed 19 Dec):** about 1 hour after the approval message (~19:40) and again the next morning at about 08:30 Baku, before the first slot. Never remind at night (21:00–08:00), each time with a message and a phone notification saying the posts are still waiting and which slots are next. Cancel the reminders once he replies. Before making a post, check Buffer (list_posts) for anything already scheduled that day so you never double-book a slot.
 5. After approval, create the Buffer posts, then confirm with the links.
 6. Append a line to `posts/LOG.md`.
 
 ## Anar's personal LinkedIn: "CIPS with Anar" (Anar's request, 17 Dec: daily)
 Goal: whenever his connections think of CIPS, they think of Anar (instructor) and Top Academy (the centre).
-- Each posting day (Mon-Sat), add ONE extra draft to the morning message, after the 3 page posts and clearly labelled "Your personal LinkedIn": an informative CIPS post in Anar's first-person voice.
+- Each posting day (Mon-Sat), add ONE extra draft to the approval message (sent the evening before), after the 3 page posts and clearly labelled "Your personal LinkedIn": an informative CIPS post in Anar's first-person voice.
 - His personal profile is NOT connected to Buffer. Never schedule it on the Top Academy page: Anar posts it himself, and it needs no "approved".
 - **Make it rich (Anar, 17 Dec: one card was "not quite enough"):** a 5-7 slide PDF carousel with real detail (modules, figures, exam facts, examples, myths) plus a full caption (about 1,800-2,700 characters, LinkedIn limit 3,000).
 - Slides: `templates/personal_cips_card.py` (`card()` per slide, then `pdf()`; example in posts/2026-12-17/personal-linkedin/make.py; same look every day: real Top Academy logo, CIPS Approved Centre logo, his photo, "CIPS with Anar · #N"). Save to `posts/YYYY-MM-DD/personal-linkedin/` with caption.md. Increase the number each time.
