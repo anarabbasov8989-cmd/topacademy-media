@@ -1,5 +1,5 @@
 # CIPS with Anar #8, video version: "OLAR, yoxsa OLMAZ?" 7 tender and ethics situations (for Anar's personal LinkedIn; he posts it himself)
-Video: cips-with-anar-08-olar-olmaz.mp4 (55 s, 9:16, music)
+Video for LinkedIn: cips-with-anar-08-olar-olmaz-4x5.mp4 (4:5, 1080x1350, 55 s, music). 9:16 version cips-with-anar-08-olar-olmaz.mp4 for Instagram Reels/stories.
 
 OLAR ✅, yoxsa OLMAZ ❌? 🤔
 
