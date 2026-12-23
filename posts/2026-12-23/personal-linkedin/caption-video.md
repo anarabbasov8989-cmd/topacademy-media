@@ -29,3 +29,14 @@ At Top Academy, a CIPS Approved Study Centre in Baku, ethics is part of every CI
 Source: cips.org, CIPS Code of Conduct.
 
 #CIPS #ProcurementEthics #Tender #Satınalma #Baku
+
+---
+FINAL (Anar's choice, 23 Dec): short caption only.
+
+Tender hələ elan olunmayıb, amma qalib artıq bəllidir. 🎭
+Tanış gəlir? 😅
+
+🇬🇧 The tender hasn't even been announced, but the winner is already known. 🎭
+Sound familiar? 😅
+
+#CIPS #ProcurementEthics #Tender #Satınalma #Baku
