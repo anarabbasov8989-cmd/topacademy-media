@@ -42,9 +42,9 @@ scenes = [
 <h1 class="up" {d(.5)} style="font-size:126px"><em>OLAR</em>,<br>yoxsa <span style="color:#e0565b">OLMAZ?</span></h1>
 <p class="en up" {d(1.0)} style="font-size:42px">OK or NOT OK? 5 situations from the CIPS Code of Conduct</p>
 <p class="up" {d(1.6)} style="font-size:46px;font-weight:700;margin-top:40px">Neçəsini düz tapacaqsınız? 🤔<span class="en" style="display:block;margin-top:14px;font-size:36px">How many will you get right?</span></p></div>''', ''),
-sit(1, '📅🎁', 'Təchizatçı Yeni il təqvimi göndərdi. Müdirə bildirdiniz, şirkət icazə verir.',
-    'A supplier sent a New Year calendar. You told your manager; company policy allows it.', True, 'OK',
-    'Cüzi dəyər + bildirilib + icazə var', 'Small value, declared, approved by your employer'),
+sit(1, '📅🖊️', 'Təchizatçı loqolu kiçik təqvim və qələm göndərdi. Müdirə bildirdiniz, şirkət icazə verir.',
+    'A supplier sent a small branded calendar and pen. You told your manager; company policy allows it.', True, 'OK',
+    'Cüzi dəyər + bildirilib + icazə var', 'Low value, declared, allowed by your employer'),
 sit(2, '👨‍👩‍👦🏆', 'Əmioğlunuzun şirkəti tenderə qatılıb. Heç kimə demədən qiymətləndirirsiniz.',
     'Your cousin’s company bids in your tender. You evaluate it and tell no one.', False, 'NOT OK',
     'Müdirə bildirin və kənara çəkilin', 'Declare the interest and step aside'),
