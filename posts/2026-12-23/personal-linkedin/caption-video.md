@@ -8,7 +8,7 @@ Tender elan olunmamış kimin qatılacağı bəllidir… qalib də əvvəlcədə
 Satınalmada hamının eşitdiyi 7 vəziyyəti CIPS Davranış Kodeksi ilə yoxladım. Möhür çıxmamış cavab verin! ⏱️
 
 1️⃣ Loqolu kiçik təqvim və qələm, müdirə bildirilib
-2️⃣ Tenderdən əvvəl "öz" şirkətlərlə kimin qatılacağını razılaşdırmaq
+2️⃣ Tenderdən əvvəl özünüzə məxsus şirkətlərlə kimin qatılacağını razılaşdırmaq
 3️⃣ Qalib əvvəlcədən bəllidir, digər təkliflər "forma üçün"dür
 4️⃣ Texniki tələbi bir şirkətə görə yazmaq
 5️⃣ "Sevimli" iştirakçıya rəqibin qiymətini demək
