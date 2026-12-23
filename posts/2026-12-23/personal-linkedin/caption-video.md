@@ -1,26 +1,31 @@
-# CIPS with Anar #8, video version: "OLAR, yoxsa OLMAZ?" (for Anar's personal LinkedIn; he posts it himself)
-Video: cips-with-anar-08-olar-olmaz.mp4 (42 s, 9:16, music)
+# CIPS with Anar #8, video version: "OLAR, yoxsa OLMAZ?" 7 tender and ethics situations (for Anar's personal LinkedIn; he posts it himself)
+Video: cips-with-anar-08-olar-olmaz.mp4 (55 s, 9:16, music)
 
 OLAR ✅, yoxsa OLMAZ ❌? 🤔
 
-Dekabrda təchizatçılar hədiyyə göndərir, təkliflər "təsadüfən" gəlir, tenderlər yaxınlaşır… CIPS Davranış Kodeksinə görə 5 vəziyyəti yoxlayın. Videonu dayandırmadan cavab verin! ⏱️
+Tender elan olunmamış kimin qatılacağı bəllidir… qalib də əvvəlcədən məlumdur… texniki tələb isə elə yazılıb ki, yalnız bir şirkət uyğun gəlir. Tanış gəlir? 😅
 
-1️⃣ Təchizatçı loqolu kiçik təqvim və qələm göndərdi, müdirə bildirdiniz
-2️⃣ Əmioğlunuzun şirkəti tenderinizə qatılıb, heç kimə demirsiniz
-3️⃣ Təchizatçı şəxsi borc təklif edir
-4️⃣ Rəqibin qiyməti "təsadüfən" e-poçtunuza gəlib
-5️⃣ Bahalı hədiyyəyə nəzakətlə "yox" deyirsiniz
+Satınalmada hamının eşitdiyi 7 vəziyyəti CIPS Davranış Kodeksi ilə yoxladım. Möhür çıxmamış cavab verin! ⏱️
 
-Neçəsini düz tapdınız? 5/5 olanlar 🏆 ilə yazsın, 3/5 olanlar 😅 ilə 😄👇
+1️⃣ Loqolu kiçik təqvim və qələm, müdirə bildirilib
+2️⃣ Tenderdən əvvəl "öz" şirkətlərlə kimin qatılacağını razılaşdırmaq
+3️⃣ Qalib əvvəlcədən bəllidir, digər təkliflər "forma üçün"dür
+4️⃣ Texniki tələbi bir şirkətə görə yazmaq
+5️⃣ "Sevimli" iştirakçıya rəqibin qiymətini demək
+6️⃣ Əmioğlunun şirkətini heç kimə demədən qiymətləndirmək
+7️⃣ Əvvəlcədən razılaşmanı görüb rəhbərliyə bildirmək
+
+Neçəsini düz tapdınız? 7/7 olanlar 🏆, "bunu öz gözümlə görmüşəm" deyənlər 👀 yazsın 👇
 
 🇬🇧
-OK ✅ or NOT OK ❌? 5 quick situations from the CIPS Code of Conduct: a small branded calendar and pen, your cousin in your tender, a "friendly" loan from a supplier, a rival's price in your inbox, and a polite "no" to an expensive gift. Answer before the stamp appears!
-How many did you get right? Drop 🏆 for 5/5 or 😅 for 3/5 in the comments 👇
+OK ✅ or NOT OK ❌? 7 tender situations every buyer has heard of: bidders agreed in advance, a winner known before the tender opens, a specification written for one company, a rival's price shared with a "favourite" bidder, a cousin's bid nobody declared… and two that are fine.
 
-The rule behind them: small gifts only if declared and approved by your employer; declare any personal interest; never borrow from or lend to suppliers; confidential information stays confidential.
+The CIPS Code of Conduct is clear: competition must be genuine, fair and transparent; suppliers are selected on fair criteria and treated equally; confidential information stays confidential; personal interests are declared; and when you see unethical practice, you report it.
+
+How many did you get right? Drop 🏆 for 7/7 or 👀 if you've seen one of these with your own eyes 👇
 
 At Top Academy, a CIPS Approved Study Centre in Baku, ethics is part of every CIPS course I teach.
 
 Source: cips.org, CIPS Code of Conduct and guidance notes.
 
-#CIPS #ProcurementEthics #Satınalma #Procurement #Baku
+#CIPS #ProcurementEthics #Tender #Satınalma #Baku

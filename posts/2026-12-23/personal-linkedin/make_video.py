@@ -28,11 +28,11 @@ CSS = '''
 .anar img{width:180px;height:180px;border-radius:50%;border:7px solid #f2b134}
 .anar b{font-size:50px;display:block}.anar span{font-size:32px;color:#cfe0ee;display:block;margin-top:6px}
 .score{display:flex;justify-content:center;gap:18px;margin-top:40px}
-.score i{font-style:normal;font-size:130px}
+.score i{font-style:normal;font-size:104px}.score{gap:8px}
 '''
 def sit(n, em, az, en, ok, verdict_en, why_az, why_en):
     stamp = f'<div class="stamp {"ok" if ok else "no"} shake" style="animation-delay:3.1s,3.6s">{"OLAR ✅" if ok else "OLMAZ ❌"}<small>{verdict_en}</small></div>'
-    return (6.4, f'''<div class="num up">VƏZİYYƏT {n}/5 · SITUATION {n}/5</div>
+    return (6.4, f'''<div class="num up">VƏZİYYƏT {n}/7 · SITUATION {n}/7</div>
 <div class="sit pop" {d(.15)}><div class="em">{em}</div><div class="az">{az}</div><div class="ensub">{en}</div></div>
 <div class="cd"><span style="animation-delay:.8s">3</span><span style="animation-delay:1.55s">2</span><span style="animation-delay:2.3s">1</span></div>
 {stamp}<div class="why up" style="animation-delay:3.7s">{why_az}<small>{why_en}</small></div>''', '')
@@ -40,32 +40,38 @@ def sit(n, em, az, en, ok, verdict_en, why_az, why_en):
 scenes = [
 (3.4, f'''<div class="hook" style="margin-top:150px"><div class="series pop">CIPS with Anar · #8</div><div class="e pop" {d(.3)} style="margin-top:50px">✅ ❌</div>
 <h1 class="up" {d(.5)} style="font-size:126px"><em>OLAR</em>,<br>yoxsa <span style="color:#e0565b">OLMAZ?</span></h1>
-<p class="en up" {d(1.0)} style="font-size:42px">OK or NOT OK? 5 situations from the CIPS Code of Conduct</p>
+<p class="en up" {d(1.0)} style="font-size:42px">OK or NOT OK? 7 tender situations every buyer has heard of, checked against the CIPS Code of Conduct</p>
 <p class="up" {d(1.6)} style="font-size:46px;font-weight:700;margin-top:40px">Neçəsini düz tapacaqsınız? 🤔<span class="en" style="display:block;margin-top:14px;font-size:36px">How many will you get right?</span></p></div>''', ''),
 sit(1, '📅🖊️', 'Təchizatçı loqolu kiçik təqvim və qələm göndərdi. Müdirə bildirdiniz, şirkət icazə verir.',
     'A supplier sent a small branded calendar and pen. You told your manager; company policy allows it.', True, 'OK',
     'Cüzi dəyər + bildirilib + icazə var', 'Low value, declared, allowed by your employer'),
-sit(2, '👨‍👩‍👦🏆', 'Əmioğlunuzun şirkəti tenderə qatılıb. Heç kimə demədən qiymətləndirirsiniz.',
+sit(2, '📞🤝', 'Tender elan olunmamış “öz” şirkətlərlə kimin qatılacağını razılaşdırırsınız.',
+    'Before the tender is announced, you agree with “your” companies who will bid.', False, 'NOT OK',
+    'Rəqabət real, ədalətli və şəffaf olmalıdır', 'Competition must be genuine, fair and transparent'),
+sit(3, '🏆🎭', 'Qalib əvvəlcədən bəllidir. Digər təkliflər “forma üçün”dür.',
+    'The winner is decided in advance. The other bids are just “for show”.', False, 'NOT OK',
+    'Bu tender deyil, tamaşadır 🎭', 'Fair criteria and equal treatment for every supplier'),
+sit(4, '📋🚧', 'Texniki tələbi elə yazırsınız ki, yalnız bir şirkət uyğun gəlsin.',
+    'You write the specification so that only one company can qualify.', False, 'NOT OK',
+    'Ehtiyacı yazın, təchizatçını yox', 'Specify the need, not the supplier'),
+sit(5, '🤫💬', '“Sevimli” iştirakçıya rəqibin qiymətini deyib: “Bir az endirin” deyirsiniz.',
+    'You tell your “favourite” bidder a rival’s price: “Just go a bit lower.”', False, 'NOT OK',
+    'Məxfi məlumat + bərabər münasibət', 'Confidential information, equal treatment'),
+sit(6, '👨‍👩‍👦🏆', 'Əmioğlunuzun şirkəti tenderə qatılıb. Heç kimə demədən qiymətləndirirsiniz.',
     'Your cousin’s company bids in your tender. You evaluate it and tell no one.', False, 'NOT OK',
     'Müdirə bildirin və kənara çəkilin', 'Declare the interest and step aside'),
-sit(3, '💸😉', 'Təchizatçı şəxsi borc təklif edir: “Bayramdan sonra qaytararsan.”',
-    'A supplier offers you a personal loan: “Pay me back after the holidays.”', False, 'NOT OK',
-    'Təchizatçıdan borc alınmır, verilmir', 'Never borrow from or lend to suppliers'),
-sit(4, '📧👀', 'Rəqib şirkətin qiyməti “təsadüfən” e-poçtunuza gəldi. İstifadə edirsiniz.',
-    'A rival’s price lands in your inbox “by accident”. You use it.', False, 'NOT OK',
-    'Məxfi məlumat məxfi qalır', 'Confidential information stays confidential'),
-sit(5, '🙏✋', 'Bahalı hədiyyəyə yazırsınız: “Təşəkkür edirik, amma qəbul edə bilmərik.”',
-    'You reply to an expensive gift: “Thank you, but we can’t accept it.”', True, 'OK',
-    'Nəzakətli “yox” peşəkarlıqdır', 'A polite “no” is professional'),
+sit(7, '🚨📣', 'Tenderdə əvvəlcədən razılaşma olduğunu görüb rəhbərliyə bildirirsiniz.',
+    'You spot a pre-arranged deal in a tender and report it to management.', True, 'OK',
+    'Bildirmək peşəkar borcdur', 'The Code asks you to report unethical practice'),
 (6.4, f'''<div class="h up" style="text-align:center;margin-top:20px">Cavablar · Answers</div>
-<div class="score">{''.join(f'<i class="pop" style="animation-delay:{.4+i*.25}s">{e}</i>' for i,e in enumerate(['✅','❌','❌','❌','✅']))}</div>
-<p class="up" {d(1.8)} style="font-size:50px;font-weight:800;text-align:center;margin-top:40px">5/5? Siz əsl peşəkarsınız 🏆<span class="en" style="display:block;margin-top:14px">5 out of 5? You think like a CIPS professional</span></p>
+<div class="score">{''.join(f'<i class="pop" style="animation-delay:{.4+i*.25}s">{e}</i>' for i,e in enumerate(['✅','❌','❌','❌','❌','❌','✅']))}</div>
+<p class="up" {d(1.8)} style="font-size:50px;font-weight:800;text-align:center;margin-top:40px">7/7? Siz əsl peşəkarsınız 🏆<span class="en" style="display:block;margin-top:14px">7 out of 7? You think like a CIPS professional</span></p>
 <div class="anar up" {d(2.6)}><img src="{img('anar-portrait.png')}"><div><b>Anar Abbasov</b><span>CIPS Instructor · Top Academy, Baku</span><span style="color:#f2b134;font-weight:700;margin-top:10px">Neçəsini tapdınız? Şərhdə yazın 👇<br>How many did you get? Tell me 👇</span></div></div>
 <p class="up" {d(3.2)} style="font-size:27px;color:#8fb3d1;text-align:center;margin-top:34px">Mənbə · Source: cips.org, CIPS Code of Conduct and guidance notes</p>''', 'center'),
 ]
 html = f'{SCR}/olar_olmaz.html'
 build(html, scenes, CSS)
 if 'stills' in sys.argv:
-    stills(html, [(0, 3.2), (1, 2.0), (1, 6.2), (2, 6.2), (4, 6.2), (6, 6.2)], f'{SCR}/olar_stills.png')
+    stills(html, [(0, 3.2), (2, 6.2), (3, 6.2), (4, 6.2), (5, 6.2), (7, 6.2), (8, 6.2)], f'{SCR}/olar_stills.png')
 else:
     print(render(html, f'{OUT}/cips-with-anar-08-olar-olmaz.mp4'))
