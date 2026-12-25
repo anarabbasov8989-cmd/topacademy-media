@@ -34,9 +34,7 @@ Most problems later in the cycle start here, with a weak specification.
 3. The same effort for every supplier: step 12 asks you to choose where your time matters most
 4. No gateway reviews: a 2-minute check now saves a 2-month problem later
 
-A worked example (a new forklift for the warehouse) is in the slides.
-
-The cycle also differs between organisations, by size, budget, structure and, in the public sector, by law. But the logic stays the same.
+Worked example in the slides: a new forklift for the warehouse.
 
 💬 Which step is weakest in your organisation? Tell me in the comments.
 
@@ -48,4 +46,4 @@ Sizin təşkilatda ən zəif addım hansıdır? 👇
 
 #CIPS #Procurement #SupplyChain #ProcurementCycle #MCIPS
 
-(Sources: cips.org Intelligence Hub, "Procurement and supply cycle"; "The thirteen steps of the procurement process")
+(Source: cips.org, Procurement and supply cycle)
