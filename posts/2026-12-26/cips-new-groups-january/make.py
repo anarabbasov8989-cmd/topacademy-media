@@ -25,7 +25,7 @@ h1 em{{font-style:normal;color:#f2b134;display:block}}
 <div class="top"><img src="{b64('logo-topacademy.png')}" style="height:{int(84*s)}px"><img src="{b64('logo-cips-approved-centre.png')}" style="height:{int(84*s)}px"></div>
 <div><div class="tag">CIPS · Level 2 · 3 · 4</div>
 <h1>Classes are in progress.<em>New groups start in January.</em></h1>
-<div class="line"><span class="dot" style="background:#2bc4a0"></span>Now: in class<span class="bar"></span><span class="dot" style="background:#f2b134"></span>January: new modules</div></div>
+</div>
 <div class="bottom"><span class="pill">Register now</span><span class="web">topacademy.az</span></div>
 </div></body></html>'''
 
