@@ -5,7 +5,6 @@ Right now, our current groups are in class at Top Academy, working through their
 Why register now, not in January?
 ✔️ You choose your group and class times first
 ✔️ You start the new modules from day one, with no catching up
-✔️ You get the current price: 300 AZN per module instead of 500 AZN
 
 What you get:
 ▪️ Clear explanations with practical examples from real supply chain work
@@ -25,7 +24,6 @@ Hazırda qruplarımızda dərslər gedir. Yeni il bayramından sonra yeni modull
 Niyə indi qeydiyyatdan keçməli?
 ✔️ Qrupunuzu və dərs vaxtını ilk siz seçirsiniz
 ✔️ Yeni modullara ilk gündən başlayırsınız
-✔️ İndiki qiymət: modul başına 500 AZN əvəzinə 300 AZN
 
 Onlayn dərslər də mümkündür. Top Academy CIPS tərəfindən təsdiq edilmiş tədris mərkəzidir.
 
