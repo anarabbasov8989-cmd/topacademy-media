@@ -20,12 +20,13 @@ h1 em{{font-style:normal;color:#f2b134;display:block}}
 .bar{{flex:0 0 {int(70*s)}px;height:3px;background:linear-gradient(90deg,#2bc4a0,#f2b134)}}
 .bottom{{display:flex;justify-content:space-between;align-items:center}}
 .pill{{background:#f2b134;color:#0b1b33;font-weight:800;font-size:{int(32*s)}px;padding:{int(18*s)}px {int(34*s)}px;border-radius:{int(40*s)}px}}
+.az{{font-size:{int(34*s)}px;color:#8fb3d1;font-weight:500;margin-top:{int(24*s)}px}}
 .web{{font-size:{int(28*s)}px;font-weight:700}}
 </style></head><body><div class="wrap">
 <div class="top"><img src="{b64('logo-topacademy.png')}" style="height:{int(84*s)}px"><img src="{b64('logo-cips-approved-centre.png')}" style="height:{int(84*s)}px"></div>
 <div><div class="tag">CIPS · Level 2 · 3 · 4</div>
 <h1>Classes are in progress.<em>New groups start in January.</em></h1>
-</div>
+<p class="az">Dərslər davam edir. Yeni qruplar yanvarda başlayır.</p></div>
 <div class="bottom"><span class="pill">Register now</span><span class="web">topacademy.az</span></div>
 </div></body></html>'''
 
